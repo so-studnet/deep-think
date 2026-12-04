@@ -1,5 +1,7 @@
 // 問題・解答記録の型。問題は JSON のパック（src/content/packs）から読み込む。
 
+import type { FollowUp, Grading } from "./grading";
+
 export const LEVELS = ["B1", "B2", "C1", "C2"] as const;
 export type Level = (typeof LEVELS)[number];
 
@@ -56,8 +58,16 @@ export type Attempt = {
   transcriptShown: boolean;
 } & (
   | { kind: "choice"; selected: number; correct: boolean }
-  | { kind: "summary" | "paraphrase"; answer: string; selfCheck?: SelfCheck }
+  | {
+      kind: "summary" | "paraphrase";
+      answer: string;
+      /** AI 採点の結果（問い直しがあれば、その後の最終結果） */
+      grading?: Grading;
+      followUp?: FollowUp;
+      /** AI 採点が使えないときの自己評価 */
+      selfCheck?: SelfCheck;
+    }
 );
 
-/** AI 採点が入るまでの自己評価。 */
+/** AI 採点が使えないときの自己評価。 */
 export type SelfCheck = "good" | "partial" | "missed";

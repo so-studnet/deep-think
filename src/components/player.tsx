@@ -5,18 +5,24 @@ import { speakLines, speechSupported, stopSpeaking } from "@/lib/speech";
 import type { Line } from "@/lib/domain/types";
 
 const RATES = [0.8, 1, 1.2] as const;
-
 const noopSubscribe = () => () => {};
 
-export function Player({ lines }: { lines: readonly Line[] }) {
+export function Player({
+  lines,
+  rate,
+  onRate,
+}: {
+  lines: readonly Line[];
+  rate: number;
+  onRate: (r: number) => void;
+}) {
   // サーバー側では対応している前提で描き、ブラウザで確かめる
   const supported = useSyncExternalStore(noopSubscribe, speechSupported, () => true);
   const [playing, setPlaying] = useState(false);
-  const [rate, setRate] = useState<number>(1);
   const [plays, setPlays] = useState(0);
 
-  // 問題が変わったら止める
-  useEffect(() => () => stopSpeaking(), [lines]);
+  // 画面を離れたら止める
+  useEffect(() => () => stopSpeaking(), []);
 
   if (!supported) {
     return <p className="text-sm">このブラウザは読み上げに対応していません。本文を表示して読んでください。</p>;
@@ -49,7 +55,7 @@ export function Player({ lines }: { lines: readonly Line[] }) {
             key={r}
             type="button"
             aria-pressed={rate === r}
-            onClick={() => setRate(r)}
+            onClick={() => onRate(r)}
             className={`h-14 w-12 text-sm ${rate === r ? "bg-zinc-200 font-semibold dark:bg-zinc-700" : ""}`}
           >
             {r}x

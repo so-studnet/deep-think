@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { TabBar } from "@/components/tab-bar";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -14,7 +15,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ja" className="h-full antialiased">
-      <body className="flex min-h-full flex-col">{children}</body>
+      <body className="flex min-h-full flex-col">
+        <main className="flex flex-1 flex-col pt-[env(safe-area-inset-top)]">{children}</main>
+        <TabBar />
+      </body>
     </html>
   );
 }

@@ -55,3 +55,20 @@ describe("pickNext", () => {
     expect(pickNext(qs, at)?.id).toBe("c");
   });
 });
+
+describe("attemptScore", () => {
+  it("AI 採点があれば理解の点数を使う", async () => {
+    const { attemptScore } = await import("./queue");
+    const a: Attempt = {
+      id: "1", questionId: "q", answeredAt: "2026-01-01T00:00:00Z", transcriptShown: false, kind: "summary", answer: "x",
+      grading: {
+        points: [{ point: "a", status: "covered", comment: "" }, { point: "b", status: "missing", comment: "" }],
+        language: { corrected: "", issues: [], natural: "" }, followUp: null, overall: "",
+      },
+      selfCheck: "good",
+    };
+    expect(attemptScore(a)).toBe(0.5);
+    expect(attemptScore({ ...a, grading: undefined })).toBe(1);
+    expect(attemptScore({ ...a, grading: undefined, selfCheck: undefined })).toBeNull();
+  });
+});

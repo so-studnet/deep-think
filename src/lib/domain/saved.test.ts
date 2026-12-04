@@ -22,3 +22,24 @@ describe("parseSaved", () => {
     expect("selfCheck" in attempts[1]).toBe(false);
   });
 });
+
+describe("parseSaved（AI 採点）", () => {
+  it("採点結果と問い直しを読み戻す。壊れた採点だけ捨てる", () => {
+    const grading = {
+      points: [{ point: "p", status: "covered", comment: "c" }],
+      language: { corrected: "x", issues: [], natural: "y" },
+      followUp: null,
+      overall: "o",
+    };
+    const raw = JSON.stringify({
+      attempts: [
+        { id: "1", questionId: "q", answeredAt: "2026-01-01T00:00:00Z", kind: "summary", answer: "a", grading, followUp: { question: "?", reply: "r" } },
+        { id: "2", questionId: "q", answeredAt: "2026-01-01T00:00:00Z", kind: "summary", answer: "a", grading: { points: "bad" } },
+      ],
+    });
+    const [a, b] = parseSaved(raw).attempts;
+    expect(a.kind === "summary" && a.grading?.points[0].status).toBe("covered");
+    expect(a.kind === "summary" && a.followUp?.reply).toBe("r");
+    expect(b.kind === "summary" && b.grading).toBeUndefined();
+  });
+});

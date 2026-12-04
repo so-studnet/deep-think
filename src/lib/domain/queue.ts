@@ -1,3 +1,4 @@
+import { comprehensionScore } from "./grading";
 import type { Attempt, Question } from "./types";
 
 // 次に出す問題を選ぶ。
@@ -15,9 +16,19 @@ export function lastAttempts(attempts: readonly Attempt[]): Map<string, Attempt>
   return map;
 }
 
+/** 1 回の解答の点数（0〜1）。採点も自己評価もなければ null。 */
+export function attemptScore(a: Attempt): number | null {
+  if (a.kind === "choice") return a.correct ? 1 : 0;
+  if (a.grading) return comprehensionScore(a.grading);
+  if (a.selfCheck) return { good: 1, partial: 0.5, missed: 0 }[a.selfCheck];
+  return null;
+}
+
+export const REVIEW_BELOW = 0.8;
+
 export function needsReview(a: Attempt): boolean {
-  if (a.kind === "choice") return !a.correct;
-  return a.selfCheck === "missed" || a.selfCheck === "partial";
+  const s = attemptScore(a);
+  return s !== null && s < REVIEW_BELOW;
 }
 
 export function pickNext(

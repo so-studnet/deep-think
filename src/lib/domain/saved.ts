@@ -1,3 +1,4 @@
+import { parseGrading, type FollowUp, type Grading } from "./grading";
 import type { Attempt, SelfCheck } from "./types";
 
 // localStorage に保存するデータの形と読み込み。壊れた要素は捨てる。
@@ -27,12 +28,31 @@ function parseAttempt(v: unknown): Attempt | null {
   }
   if (a.kind === "summary" || a.kind === "paraphrase") {
     if (typeof a.answer !== "string") return null;
+    const out: Attempt = { ...base, kind: a.kind, answer: a.answer };
     const selfCheck = SELF_CHECKS.find((s) => s === a.selfCheck);
-    return selfCheck
-      ? { ...base, kind: a.kind, answer: a.answer, selfCheck }
-      : { ...base, kind: a.kind, answer: a.answer };
+    if (selfCheck) out.selfCheck = selfCheck;
+    const grading = reviveGrading(a.grading);
+    if (grading) out.grading = grading;
+    const followUp = reviveFollowUp(a.followUp);
+    if (followUp) out.followUp = followUp;
+    return out;
   }
   return null;
+}
+
+function reviveGrading(v: unknown): Grading | null {
+  if (typeof v !== "object" || v === null) return null;
+  const points = (v as { points?: unknown }).points;
+  if (!Array.isArray(points)) return null;
+  const rubric = points.map((p) => (typeof p?.point === "string" ? p.point : "")).filter(Boolean);
+  if (rubric.length !== points.length) return null;
+  return parseGrading(JSON.stringify(v), rubric, false);
+}
+
+function reviveFollowUp(v: unknown): FollowUp | null {
+  if (typeof v !== "object" || v === null) return null;
+  const { question, reply } = v as Record<string, unknown>;
+  return typeof question === "string" && typeof reply === "string" ? { question, reply } : null;
 }
 
 export function parseSaved(raw: string | null): SavedData {
