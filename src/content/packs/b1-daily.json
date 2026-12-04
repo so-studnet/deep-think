@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "id": "b1-daily",
+  "title": "B1 Daily life",
+  "questions": [
+    {
+      "id": "b1d-01",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Borrowing a charger", "situation": "大学の図書館で",
+        "lines": [
+          { "speaker": "Leo", "text": "Sorry to bother you, but do you have a phone charger I could borrow?" },
+          { "speaker": "Hana", "text": "I do, but my battery's pretty low too." },
+          { "speaker": "Leo", "text": "Just ten minutes would really help. I'm waiting for an important call." }
+        ],
+        "keyPoints": ["Leo asks to borrow a charger", "Hana's battery is low too", "Leo only needs it for ten minutes because he expects an important call"]
+      },
+      "task": {
+        "kind": "choice", "type": "next", "question": "What is Hana most likely to say next?",
+        "options": ["Okay, go ahead. Just give it back when you're done.", "I don't have a phone.", "The library closes at ten.", "Sorry, I'm waiting for a call from you."],
+        "answerIndex": 0,
+        "explanation": "「10分だけでいい」と頼まれたので、条件付きで貸すのが自然。go ahead =どうぞ。"
+      }
+    },
+    {
+      "id": "b1d-02",
+      "passage": {
+        "level": "B1", "genre": "voicemail", "title": "Package delivery", "situation": "宅配業者からの留守電",
+        "lines": [
+          { "text": "Hi, this is Express Delivery. We tried to deliver a package to you today, but no one was home." },
+          { "text": "We'll try again tomorrow between two and five." },
+          { "text": "If that time doesn't work, you can pick it up at our office on Main Street after six." }
+        ],
+        "keyPoints": ["A delivery was attempted but no one was home", "They will try again tomorrow from 2 to 5", "Or the package can be picked up at the Main Street office after 6"]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "The delivery company couldn't deliver a package because no one was home. They'll try again tomorrow between two and five, or it can be picked up at their Main Street office after six."
+      }
+    },
+    {
+      "id": "b1d-03",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Too spicy", "situation": "レストランで友人と",
+        "lines": [
+          { "speaker": "Ryan", "text": "How's your curry?" },
+          { "speaker": "Emi", "text": "It's good, but way spicier than I expected. My mouth is on fire." },
+          { "speaker": "Ryan", "text": "Here, have some of my rice. It'll help." }
+        ],
+        "keyPoints": ["Emi's curry is much spicier than she expected", "Ryan offers his rice to help"]
+      },
+      "task": {
+        "kind": "paraphrase", "target": "It's good, but way spicier than I expected.",
+        "modelAnswer": "It tastes nice, but it's much hotter than I thought it would be."
+      }
+    },
+    {
+      "id": "b1d-04",
+      "passage": {
+        "level": "B1", "genre": "monologue", "title": "Morning walks", "situation": "友人の話",
+        "lines": [
+          { "text": "I started walking for twenty minutes every morning before work." },
+          { "text": "At first it was hard to get up early, but now I actually look forward to it." },
+          { "text": "I sleep better, and I'm not as tired in the afternoon anymore." }
+        ],
+        "keyPoints": ["The speaker walks 20 minutes every morning before work", "Getting up early was hard at first but now they enjoy it", "They sleep better and are less tired in the afternoon"]
+      },
+      "task": {
+        "kind": "choice", "type": "gist", "question": "What is the speaker mainly talking about?",
+        "options": ["Why they quit their job", "The good effects of a new morning habit", "Problems with sleeping too much", "A walking tour they joined"],
+        "answerIndex": 1,
+        "explanation": "朝の散歩を始めて、最初はつらかったが今は楽しみで、よく眠れて午後も疲れにくい、という「習慣の良い効果」の話。"
+      }
+    },
+    {
+      "id": "b1d-05",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Hotel check-in", "situation": "ホテルのフロント",
+        "lines": [
+          { "speaker": "Clerk", "text": "Welcome. Do you have a reservation?" },
+          { "speaker": "Ken", "text": "Yes, under Tanaka, for two nights." },
+          { "speaker": "Clerk", "text": "Thank you. Your room isn't ready yet, I'm afraid. Check-in starts at three." },
+          { "speaker": "Ken", "text": "That's fine. Could I leave my bags here until then?" }
+        ],
+        "keyPoints": ["Ken has a reservation for two nights", "His room is not ready; check-in is at three", "He asks to leave his bags until then"]
+      },
+      "task": {
+        "kind": "choice", "type": "next", "question": "What is the clerk most likely to say next?",
+        "options": ["Sorry, we're fully booked.", "Of course. I'll give you a claim ticket.", "Check-out is at eleven.", "Your room is ready now."],
+        "answerIndex": 1,
+        "explanation": "荷物を預けたいと頼まれたので、引き換え券を渡して預かるのが自然。claim ticket =荷物の預かり札。"
+      }
+    },
+    {
+      "id": "b1d-06",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Cancelled class", "situation": "英会話教室の受付と生徒",
+        "lines": [
+          { "speaker": "Staff", "text": "I'm sorry, but tonight's class is cancelled. The teacher has the flu." },
+          { "speaker": "Mari", "text": "Oh, that's a shame. Will there be a make-up lesson?" },
+          { "speaker": "Staff", "text": "Yes, next Wednesday at the same time. Or you can get a refund for this one." }
+        ],
+        "keyPoints": ["Tonight's class is cancelled because the teacher has the flu", "There is a make-up lesson next Wednesday at the same time", "Mari can also get a refund"]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "Tonight's class is cancelled because the teacher has the flu. Mari can take a make-up lesson next Wednesday at the same time or get a refund."
+      }
+    },
+    {
+      "id": "b1d-07",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Recommending a show", "situation": "同僚どうしの雑談",
+        "lines": [
+          { "speaker": "Jess", "text": "Have you seen that new detective show everyone's talking about?" },
+          { "speaker": "Dan", "text": "I watched the first episode, but it didn't really grab me." },
+          { "speaker": "Jess", "text": "Give it a couple more. It gets really good after episode three." }
+        ],
+        "keyPoints": ["Jess asks about a popular new detective show", "Dan watched one episode and wasn't interested", "Jess says it gets good after episode three"]
+      },
+      "task": {
+        "kind": "choice", "type": "vocab", "question": "What does Dan mean by \"it didn't really grab me\"?",
+        "options": ["He couldn't find the show.", "The show didn't interest him much.", "He didn't have time to watch it.", "The show was too scary."],
+        "answerIndex": 1,
+        "explanation": "grab someone = 人の心をつかむ。「あまり引き込まれなかった」という意味。"
+      }
+    },
+    {
+      "id": "b1d-08",
+      "passage": {
+        "level": "B1", "genre": "announcement", "title": "Platform change", "situation": "駅のアナウンス",
+        "lines": [
+          { "text": "Attention, please. The 10:40 express to Riverside will now depart from platform six, not platform two." },
+          { "text": "We apologize for the inconvenience." },
+          { "text": "Passengers for Riverside, please make your way to platform six as soon as possible." }
+        ],
+        "keyPoints": ["The 10:40 express to Riverside changed platforms", "It now leaves from platform 6 instead of 2", "Passengers should go to platform 6 quickly"]
+      },
+      "task": {
+        "kind": "paraphrase", "target": "Passengers for Riverside, please make your way to platform six as soon as possible.",
+        "modelAnswer": "If you're going to Riverside, please go to platform six right away."
+      }
+    },
+    {
+      "id": "b1d-09",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Splitting the bill", "situation": "食事の後、友人どうし",
+        "lines": [
+          { "speaker": "Amy", "text": "So the total is ninety dollars. Should we just split it three ways?" },
+          { "speaker": "Ben", "text": "Actually, I only had a salad and water." },
+          { "speaker": "Amy", "text": "Oh, right. You and Carl had a lot less than me." }
+        ],
+        "keyPoints": ["The bill is ninety dollars", "Amy suggests splitting it equally", "Ben points out he ordered very little", "Amy realizes she ate more than the others"]
+      },
+      "task": {
+        "kind": "choice", "type": "intent", "question": "Why does Ben say, \"I only had a salad and water\"?",
+        "options": ["He wants to order more food.", "He thinks splitting equally is unfair to him.", "He is complaining about the salad.", "He wants Amy to pay for everything."],
+        "answerIndex": 1,
+        "explanation": "均等に割る提案に対して、自分は少ししか頼んでいないと遠回しに伝えている。直接「不公平」と言わない婉曲な言い方。"
+      }
+    },
+    {
+      "id": "b1d-10",
+      "passage": {
+        "level": "B1", "genre": "dialogue", "title": "Haircut", "situation": "美容院で",
+        "lines": [
+          { "speaker": "Stylist", "text": "So, what are we doing today?" },
+          { "speaker": "Nao", "text": "Just a trim, please. About two centimeters off. I'm trying to grow it out." },
+          { "speaker": "Stylist", "text": "Got it. Do you want to keep the bangs the same length?" }
+        ],
+        "keyPoints": ["Nao wants only a small trim (about 2 cm)", "She is trying to grow her hair longer", "The stylist asks about the bangs"]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "Nao asks for just a small trim of about two centimeters because she's growing her hair out, and the stylist asks whether to keep her bangs the same."
+      }
+    }
+  ]
+}

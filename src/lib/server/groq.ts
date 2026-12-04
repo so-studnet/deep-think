@@ -33,11 +33,17 @@ export async function gradeWithGroq(
 
   // 返答の形が崩れていたら 1 回だけやり直す
   for (let attempt = 0; attempt < 2; attempt++) {
-    const res = await doFetch(GROQ_URL, {
-      method: "POST",
-      headers: { "Content-Type": "application/json", Authorization: `Bearer ${opts.apiKey}` },
-      body,
-    });
+    let res: Response;
+    try {
+      res = await doFetch(GROQ_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Authorization: `Bearer ${opts.apiKey}` },
+        body,
+        signal: AbortSignal.timeout(30_000),
+      });
+    } catch (e) {
+      return { ok: false, error: { kind: "upstream", status: 0, detail: String(e).slice(0, 300) } };
+    }
     if (res.status === 429) return { ok: false, error: { kind: "rate_limited" } };
     if (!res.ok) {
       const detail = (await res.text().catch(() => "")).slice(0, 300);

@@ -8,4 +8,4 @@ npm run dev   # http://localhost:3000
 npm run check # テスト・lint・型チェック・ビルド
 ```
 
-詳しくは `docs/` を参照。
+AI 採点を試すときは `.env.example` を `.env.local` にコピーして値を入れる。公開の手順は `docs/setup.md`、設計は `docs/architecture.md`。

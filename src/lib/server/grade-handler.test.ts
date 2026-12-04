@@ -50,6 +50,13 @@ describe("handleGrade", () => {
     expect((await handleGrade({ questionId: summary.id, answer: "x" }, "secret", env, g)).status).toBe(502);
     expect(g).toHaveBeenCalledTimes(2);
   });
+  it("通信エラーは 502", async () => {
+    const f = vi.fn(async () => {
+      throw new TypeError("fetch failed");
+    });
+    const r = await handleGrade({ questionId: summary.id, answer: "x" }, "secret", env, f);
+    expect(r.status).toBe(502);
+  });
   it("回数制限は 429", async () => {
     const f = vi.fn(async () => new Response("", { status: 429 }));
     expect((await handleGrade({ questionId: summary.id, answer: "x" }, "secret", env, f)).status).toBe(429);

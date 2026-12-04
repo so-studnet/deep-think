@@ -6,7 +6,7 @@
 
 ## ドキュメント
 
-- `docs/requirements.md` 要件 / `docs/architecture.md` 設計 / `docs/roadmap.md` 進み具合
+- `docs/requirements.md` 要件 / `docs/architecture.md` 設計 / `docs/roadmap.md` 進み具合 / `docs/setup.md` 公開手順（利用者向け）
 - 仕様や構成を変えたら docs も更新する
 
 ## 開発ルール
@@ -21,3 +21,9 @@
 ## コミット前のチェック
 
 `npm run check`（テスト・lint・型チェック・ビルド）
+
+## 問題パックの追加
+
+- `src/content/packs/<名前>.json` を作り、`src/content/index.ts` の `RAW_PACKS` に足す。形は `src/lib/domain/types.ts` の `Pack`
+- 会話文中心、50〜120 語。言い換えの `target` は本文の文をそのまま入れる。選択問題の解説は日本語
+- `npm test` でパックの検証（壊れた問題がないか、id の重複）が走る

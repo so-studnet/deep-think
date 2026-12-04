@@ -5,6 +5,7 @@ import { QUESTIONS } from "@/content";
 import type { FollowUp, Grading } from "@/lib/domain/grading";
 import { poolFor, resolveLevel } from "@/lib/domain/level";
 import { pickNext } from "@/lib/domain/queue";
+import { shuffledOrder } from "@/lib/domain/shuffle";
 import { todayStats } from "@/lib/domain/stats";
 import type { Attempt, ChoiceTask, Question, SelfCheck } from "@/lib/domain/types";
 import { requestGrade } from "@/lib/grade-client";
@@ -123,6 +124,7 @@ export function Practice() {
         <ChoiceArea
           key={current.id}
           task={task}
+          seed={`${current.id}:${attempts.filter((a) => a.questionId === current.id).length}`}
           answered={answered?.kind === "choice" ? answered : null}
           onAnswer={(selected) =>
             save({ ...base(), kind: "choice", selected, correct: selected === task.answerIndex })
@@ -185,18 +187,23 @@ function Highlight({ text, target }: { text: string; target: string }) {
 
 function ChoiceArea({
   task,
+  seed,
   answered,
   onAnswer,
 }: {
   task: ChoiceTask;
+  /** 選択肢の並べ替えの種。最初の表示で固定する。 */
+  seed: string;
   answered: Extract<Attempt, { kind: "choice" }> | null;
   onAnswer: (i: number) => void;
 }) {
+  const [order] = useState(() => shuffledOrder(task.options.length, seed));
   return (
     <section className="flex flex-col gap-3">
       <h2 className="font-semibold" lang="en">{task.question}</h2>
       <ul className="flex flex-col gap-2">
-        {task.options.map((opt, i) => {
+        {order.map((i, pos) => {
+          const opt = task.options[i];
           const isAnswer = i === task.answerIndex;
           const isSelected = answered?.selected === i;
           const state = !answered
@@ -215,7 +222,7 @@ function ChoiceArea({
                 className={`flex w-full items-start gap-3 rounded-2xl border-2 border-zinc-200 p-3 text-left dark:border-zinc-800 ${state}`}
                 lang="en"
               >
-                <span className="font-mono text-sm leading-6">{"ABCD"[i] ?? i + 1}</span>
+                <span className="font-mono text-sm leading-6">{"ABCD"[pos] ?? pos + 1}</span>
                 <span className="leading-6">{opt}</span>
                 {answered && isAnswer && <span className="ml-auto shrink-0 text-sm" lang="ja">正解</span>}
               </button>
