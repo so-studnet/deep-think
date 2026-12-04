@@ -1,0 +1,299 @@
+{
+  "version": 1,
+  "id": "starter",
+  "title": "Starter (B1)",
+  "questions": [
+    {
+      "id": "starter-01",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "Running late",
+        "situation": "朝、同僚どうしの電話",
+        "lines": [
+          { "speaker": "Maya", "text": "Hey Tom, it's Maya. I'm stuck on the train. There was an accident at the next station." },
+          { "speaker": "Tom", "text": "Oh no. Are you okay?" },
+          { "speaker": "Maya", "text": "I'm fine, but I'll probably be about thirty minutes late. Could you start the meeting without me?" },
+          { "speaker": "Tom", "text": "Sure. I'll go over the sales numbers first, and you can do the new plan when you get here." },
+          { "speaker": "Maya", "text": "Perfect. Thanks a lot." }
+        ],
+        "keyPoints": [
+          "Maya's train is delayed because of an accident",
+          "She will be about 30 minutes late",
+          "Tom will start the meeting with the sales numbers",
+          "Maya will present the new plan when she arrives"
+        ]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "Maya's train is delayed, so she'll be about 30 minutes late. Tom will start the meeting with the sales numbers, and she'll present the new plan when she arrives."
+      }
+    },
+    {
+      "id": "starter-02",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "Weekend plans",
+        "situation": "金曜の夕方、友人どうしの会話",
+        "lines": [
+          { "speaker": "Ken", "text": "Got any plans for the weekend?" },
+          { "speaker": "Lisa", "text": "Not really. I was going to go hiking, but it's supposed to rain all day Saturday." },
+          { "speaker": "Ken", "text": "That's too bad. There's a new ramen place near the station. Want to check it out?" },
+          { "speaker": "Lisa", "text": "Sounds good, but I'm trying to save money this month." }
+        ],
+        "keyPoints": [
+          "Lisa wanted to go hiking",
+          "It will rain on Saturday",
+          "Ken suggests a new ramen place",
+          "Lisa hesitates because she is saving money"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "next",
+        "question": "What is Ken most likely to say next?",
+        "options": [
+          "No worries. It's pretty cheap, and I can pay this time.",
+          "Great, I'll bring my hiking boots.",
+          "Yes, the weather will be perfect on Saturday.",
+          "I don't like ramen very much."
+        ],
+        "answerIndex": 0,
+        "explanation": "Lisa は「節約中」と言って迷っている。それに応えて「安いし、今回はおごるよ」と言うのが自然。ハイキングと晴れは本文と合わない。"
+      }
+    },
+    {
+      "id": "starter-03",
+      "passage": {
+        "level": "B1",
+        "genre": "voicemail",
+        "title": "Dentist appointment",
+        "situation": "歯医者からの留守電",
+        "lines": [
+          { "text": "Hello, this is Rachel from Greenwood Dental, calling for Mr. Sato." },
+          { "text": "I'm afraid Dr. Lee is sick tomorrow, so we need to move your appointment." },
+          { "text": "We have openings on Thursday at ten or Friday at four." },
+          { "text": "Please call us back at 555-0187 to let us know which works better for you. Thank you." }
+        ],
+        "keyPoints": [
+          "The dentist (Dr. Lee) is sick tomorrow",
+          "Mr. Sato's appointment must be moved",
+          "Options: Thursday at 10 or Friday at 4",
+          "He should call back to choose"
+        ]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "The dental office called to say Dr. Lee is sick tomorrow, so Mr. Sato's appointment has to be moved. He can choose Thursday at ten or Friday at four and should call back."
+      }
+    },
+    {
+      "id": "starter-04",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "A new phone",
+        "situation": "家電量販店で客と店員",
+        "lines": [
+          { "speaker": "Clerk", "text": "Can I help you find anything?" },
+          { "speaker": "Yuki", "text": "Yes, I'm looking for a new phone. My old one keeps dying by lunchtime." },
+          { "speaker": "Clerk", "text": "So battery life is the most important thing for you?" },
+          { "speaker": "Yuki", "text": "Exactly. I don't really care about the camera." }
+        ],
+        "keyPoints": [
+          "Yuki wants a new phone",
+          "Her old phone's battery runs out by lunchtime",
+          "Battery life matters most; the camera doesn't"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "My old one keeps dying by lunchtime.",
+        "modelAnswer": "The battery on my current phone runs out before noon every day."
+      }
+    },
+    {
+      "id": "starter-05",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "Moving apartments",
+        "situation": "友人どうしの会話",
+        "lines": [
+          { "speaker": "Sam", "text": "I heard you're moving. Where to?" },
+          { "speaker": "Nina", "text": "Just a few blocks away. My building's getting really noisy because of the construction next door." },
+          { "speaker": "Sam", "text": "Do you need a hand on moving day?" },
+          { "speaker": "Nina", "text": "That would be amazing. It's next Saturday morning. I'll buy you lunch." }
+        ],
+        "keyPoints": [
+          "Nina is moving a few blocks away",
+          "Her building is noisy because of construction next door",
+          "Sam offers to help",
+          "Moving day is next Saturday morning; Nina will buy lunch"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "intent",
+        "question": "Why does Sam ask, \"Do you need a hand on moving day?\"",
+        "options": [
+          "He wants to borrow something from Nina.",
+          "He is offering to help Nina move.",
+          "He wants to know what time she is moving.",
+          "He is asking if she hurt her hand."
+        ],
+        "answerIndex": 1,
+        "explanation": "need a hand = 手伝いが要る。Sam は引っ越しの手伝いを申し出ている。Nina も「助かる、お昼をおごる」と応じている。"
+      }
+    },
+    {
+      "id": "starter-06",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "Ordering coffee",
+        "situation": "カフェのカウンター",
+        "lines": [
+          { "speaker": "Barista", "text": "Hi there, what can I get for you?" },
+          { "speaker": "Alex", "text": "Can I get a large latte with oat milk?" },
+          { "speaker": "Barista", "text": "Sure. Just so you know, we're out of oat milk right now. We have almond or soy." }
+        ],
+        "keyPoints": [
+          "Alex orders a large oat milk latte",
+          "The cafe has no oat milk",
+          "Almond or soy milk are available"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "next",
+        "question": "What is Alex most likely to say next?",
+        "options": [
+          "Great, oat milk is my favorite.",
+          "Hmm, I'll go with almond, then.",
+          "Can I get a large latte with oat milk?",
+          "No thanks, I already paid."
+        ],
+        "answerIndex": 1,
+        "explanation": "オーツミルクが切れていて、アーモンドか豆乳と言われた。代わりを選ぶ「じゃあアーモンドで」が自然。go with 〜 =〜にする。"
+      }
+    },
+    {
+      "id": "starter-07",
+      "passage": {
+        "level": "B1",
+        "genre": "monologue",
+        "title": "Learning to cook",
+        "situation": "ポッドキャストの一部",
+        "lines": [
+          { "text": "When I moved out, I couldn't cook at all. I basically lived on instant noodles." },
+          { "text": "Then a friend told me to learn just one dish a week. No pressure, just one." },
+          { "text": "It sounded too simple, but it worked. After a year, I could make around fifty meals." },
+          { "text": "Now cooking is actually the most relaxing part of my day." }
+        ],
+        "keyPoints": [
+          "The speaker couldn't cook after moving out",
+          "A friend suggested learning one dish a week",
+          "After a year they could make about 50 meals",
+          "Cooking is now relaxing for them"
+        ]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "The speaker couldn't cook at first, but by learning one dish a week, as a friend suggested, they could make about fifty meals after a year, and now cooking relaxes them."
+      }
+    },
+    {
+      "id": "starter-08",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "Lost umbrella",
+        "situation": "駅の遺失物窓口",
+        "lines": [
+          { "speaker": "Staff", "text": "How can I help?" },
+          { "speaker": "Mika", "text": "I left my umbrella on the train this morning. It's dark blue with a wooden handle." },
+          { "speaker": "Staff", "text": "Do you remember which train?" },
+          { "speaker": "Mika", "text": "The 8:15 to Central. I was in one of the front cars." },
+          { "speaker": "Staff", "text": "Let me check. We had a few umbrellas come in from that line." }
+        ],
+        "keyPoints": [
+          "Mika left her umbrella on the train",
+          "It's dark blue with a wooden handle",
+          "It was the 8:15 to Central, front car",
+          "The staff will check"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "next",
+        "question": "What is the staff member most likely to say next?",
+        "options": [
+          "Sorry, we don't sell umbrellas here.",
+          "The 8:15 train is always late.",
+          "Is this it? Dark blue, wooden handle?",
+          "You should buy a new umbrella at the station."
+        ],
+        "answerIndex": 2,
+        "explanation": "「その路線から何本か届いている、確認します」の後なので、見つけた傘を見せて確かめるのが自然。"
+      }
+    },
+    {
+      "id": "starter-09",
+      "passage": {
+        "level": "B1",
+        "genre": "dialogue",
+        "title": "Gym membership",
+        "situation": "ジムの受付",
+        "lines": [
+          { "speaker": "Staff", "text": "Our monthly plan is fifty dollars, but if you sign up for a year, it works out to forty a month." },
+          { "speaker": "Jun", "text": "Hmm, I'm not sure I'll stick with it for a whole year." },
+          { "speaker": "Staff", "text": "That's fair. You can always start monthly and switch later." }
+        ],
+        "keyPoints": [
+          "Monthly plan: $50; yearly plan: $40 a month",
+          "Jun isn't sure he will keep going for a year",
+          "He can start monthly and switch later"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "Hmm, I'm not sure I'll stick with it for a whole year.",
+        "modelAnswer": "I don't know if I'll keep coming to the gym for twelve months."
+      }
+    },
+    {
+      "id": "starter-10",
+      "passage": {
+        "level": "B1",
+        "genre": "announcement",
+        "title": "Store announcement",
+        "situation": "スーパーの店内放送",
+        "lines": [
+          { "text": "Attention, shoppers. Our store will be closing in fifteen minutes." },
+          { "text": "Please bring your final purchases to the registers at the front." },
+          { "text": "Also, all bread and baked goods are now half price until closing. Thank you for shopping with us." }
+        ],
+        "keyPoints": [
+          "The store closes in 15 minutes",
+          "Shoppers should go to the front registers",
+          "Bread and baked goods are half price until closing"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "gist",
+        "question": "What does the announcement tell shoppers?",
+        "options": [
+          "The store is opening a new bakery.",
+          "The store will close soon, and bread is discounted.",
+          "The registers at the front are closed.",
+          "The store will be closed tomorrow."
+        ],
+        "answerIndex": 1,
+        "explanation": "要点は「あと15分で閉店」と「パン類が閉店まで半額」の2つ。レジは前方に持ってくるよう案内している（閉まっているのではない）。"
+      }
+    }
+  ]
+}

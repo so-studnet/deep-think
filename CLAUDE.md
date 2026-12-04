@@ -1,0 +1,29 @@
+# Deep Think
+
+短い英語を聞いて、要約・言い換え・選択問題を解く自分用の英語学習アプリ。
+
+@AGENTS.md
+
+## ドキュメント
+
+- `docs/requirements.md` 要件 / `docs/architecture.md` 設計 / `docs/roadmap.md` 進み具合 / `docs/setup.md` 公開手順（利用者向け）
+- 仕様や構成を変えたら docs も更新する
+
+## 開発ルール
+
+- 間違えやすいロジックは `src/lib/domain/` の純粋関数にし、Vitest でテストする
+- 日時は UTC の ISO 文字列で保存し、表示は端末のタイムゾーン
+- UI の文言は日本語、問題文・選択肢は英語
+- スマホ優先（片手で押せる大きさ）、PC でも中央寄せで使える
+- 秘密の値（Groq の API キーなど）はコミットしない。`.env.local` と Vercel の環境変数に入れる
+- 費用は無料で運用する。有料のサービスを足すときは必ず相談する
+
+## コミット前のチェック
+
+`npm run check`（テスト・lint・型チェック・ビルド）
+
+## 問題パックの追加
+
+- `src/content/packs/<名前>.json` を作り、`src/content/index.ts` の `RAW_PACKS` に足す。形は `src/lib/domain/types.ts` の `Pack`
+- 会話文中心、50〜120 語。言い換えの `target` は本文の文をそのまま入れる。選択問題の解説は日本語
+- `npm test` でパックの検証（壊れた問題がないか、id の重複）が走る
