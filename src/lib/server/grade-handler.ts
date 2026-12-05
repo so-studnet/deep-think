@@ -1,7 +1,7 @@
 import "server-only";
 
-import { QUESTIONS } from "@/content";
 import { MAX_ANSWER_LENGTH, type FollowUp, type Grading } from "@/lib/domain/grading";
+import { parseQuestion, transcriptText } from "@/lib/domain/pack";
 import { gradeWithGroq } from "./groq";
 
 // /api/grade の中身。環境変数と fetch を外から渡してテストできる形にしている。
@@ -10,7 +10,9 @@ export type GradeEnv = { GROQ_API_KEY?: string; GROQ_MODEL?: string };
 
 export type HandlerResult =
   | { status: 200; body: { grading: Grading } }
-  | { status: 400 | 404 | 429 | 502 | 503; body: { error: string; detail?: string } };
+  | { status: 400 | 429 | 502 | 503; body: { error: string; detail?: string } };
+
+const MAX_PASSAGE_LENGTH = 6000;
 
 const isNonEmpty = (v: unknown, max: number): v is string =>
   typeof v === "string" && v.trim() !== "" && v.length <= max;
@@ -23,8 +25,8 @@ export async function handleGrade(
   if (!env.GROQ_API_KEY) return { status: 503, body: { error: "not_configured" } };
 
   if (typeof body !== "object" || body === null) return { status: 400, body: { error: "bad_request" } };
-  const { questionId, answer, followUp } = body as Record<string, unknown>;
-  if (typeof questionId !== "string" || !isNonEmpty(answer, MAX_ANSWER_LENGTH)) {
+  const { question, answer, followUp } = body as Record<string, unknown>;
+  if (!isNonEmpty(answer, MAX_ANSWER_LENGTH)) {
     return { status: 400, body: { error: "bad_request" } };
   }
   let fu: FollowUp | undefined;
@@ -36,9 +38,10 @@ export async function handleGrade(
     fu = { question: f.question, reply: f.reply };
   }
 
-  // 問題文はクライアントから受け取らず、サーバーにある問題を使う
-  const q = QUESTIONS.find((x) => x.id === questionId);
-  if (!q || q.task.kind === "choice") return { status: 404, body: { error: "unknown_question" } };
+  // 問題はブラウザから受け取る（読み込んだパックはサーバーにないため）。形を検証し、長すぎる本文は断る
+  const q = parseQuestion(question);
+  if (!q || q.task.kind === "choice") return { status: 400, body: { error: "bad_question" } };
+  if (transcriptText(q.passage).length > MAX_PASSAGE_LENGTH) return { status: 400, body: { error: "passage_too_long" } };
 
   const r = await gradeWithGroq(q, answer.trim(), fu, {
     apiKey: env.GROQ_API_KEY,

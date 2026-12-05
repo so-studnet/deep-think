@@ -1,9 +1,9 @@
 import { attemptScore } from "./queue";
-import type { Attempt, Question } from "./types";
+import type { Attempt, ChoiceType, Question } from "./types";
 
 // 履歴画面の集計。
 
-export type KindKey = "summary" | "paraphrase" | "gist" | "intent" | "vocab" | "next";
+export type KindKey = "summary" | "paraphrase" | ChoiceType;
 
 export function kindKey(q: Question): KindKey {
   return q.task.kind === "choice" ? q.task.type : q.task.kind;

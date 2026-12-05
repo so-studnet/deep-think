@@ -1,16 +1,16 @@
 "use client";
 
-import { QUESTIONS } from "@/content";
 import { listeningOnlyRate, statsByKind } from "@/lib/domain/history";
 import { attemptScore } from "@/lib/domain/queue";
-import { useSaved } from "@/lib/store";
+import { useQuestions, useSaved } from "@/lib/store";
 import { GradingView } from "./grading-view";
-import { KIND_LABEL, labelOf, ModelAnswer, Transcript } from "./practice";
+import { Credit, KIND_LABEL, labelOf, ModelAnswer, Transcript } from "./practice";
 
 const pct = (n: number) => `${Math.round(n * 100)}%`;
 
 export function History() {
   const { attempts } = useSaved();
+  const QUESTIONS = useQuestions();
   const byId = new Map(QUESTIONS.map((q) => [q.id, q]));
   const recent = [...attempts].sort((a, b) => b.answeredAt.localeCompare(a.answeredAt)).slice(0, 50);
   const kinds = statsByKind(QUESTIONS, attempts);
@@ -66,6 +66,7 @@ export function History() {
                         <span className="w-20 text-right text-xs tabular-nums">{when}</span>
                       </summary>
                       <div className="flex flex-col gap-3 border-t border-zinc-200 p-3 dark:border-zinc-800">
+                        <Credit passage={q.passage} />
                         <Transcript question={q} />
                         {a.kind === "choice" && q.task.kind === "choice" ? (
                           <div className="text-sm">

@@ -5,11 +5,20 @@ import type { FollowUp, Grading } from "./grading";
 export const LEVELS = ["B1", "B2", "C1", "C2"] as const;
 export type Level = (typeof LEVELS)[number];
 
-export const GENRES = ["dialogue", "monologue", "voicemail", "announcement"] as const;
+export const GENRES = ["dialogue", "monologue", "narration", "voicemail", "announcement"] as const;
 export type Genre = (typeof GENRES)[number];
 
-/** 1 行の発話。会話文なら speaker を付ける。 */
-export type Line = { speaker?: string; text: string };
+/** 1 行の発話。会話文なら speaker を付ける。t は音声・動画の中の開始秒（あれば）。 */
+export type Line = { speaker?: string; text: string; t?: number };
+
+/** 素材の出どころと再生のしかた。start / end は秒。 */
+export type Source =
+  | { kind: "youtube"; videoId: string; start: number; end: number; channel: string; videoTitle: string }
+  | { kind: "audio"; url: string; start: number; end: number; credit: string }
+  | { kind: "text" };
+
+/** 本から取ったときの書誌情報。 */
+export type Work = { title: string; author: string; year?: number; textUrl?: string };
 
 export type Passage = {
   level: Level;
@@ -17,12 +26,14 @@ export type Passage = {
   title: string;
   /** 場面の説明（日本語）。聞く前に表示する。 */
   situation: string;
+  source: Source;
+  work?: Work;
   lines: Line[];
   /** 採点用の要点（英語、3〜4 個）。 */
   keyPoints: string[];
 };
 
-export const CHOICE_TYPES = ["gist", "intent", "vocab", "next"] as const;
+export const CHOICE_TYPES = ["gist", "detail", "intent", "attitude", "implication", "vocab", "next"] as const;
 export type ChoiceType = (typeof CHOICE_TYPES)[number];
 
 export type SummaryTask = { kind: "summary"; modelAnswer: string };

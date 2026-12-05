@@ -5,7 +5,7 @@ import type { Question } from "./types";
 const summaryQ: Question = {
   id: "s",
   passage: {
-    level: "B1", genre: "dialogue", title: "t", situation: "-",
+    level: "B1", genre: "dialogue", title: "t", situation: "-", source: { kind: "text" },
     lines: [{ speaker: "A", text: "I'm late." }],
     keyPoints: ["A is late", "A apologizes"],
   },

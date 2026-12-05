@@ -1,0 +1,759 @@
+{
+  "version": 1,
+  "id": "books-1",
+  "title": "本 1：ワイルド・ウッドハウス・フィッツジェラルド",
+  "questions": [
+    {
+      "id": "bk-earnest-01",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Eight bottles of champagne",
+        "situation": "戯曲。独身紳士アルジャーノンと執事レーンの会話",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 129.9,
+          "end": 167.4,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "Oh! by the way, Lane, I see from your book that on Thursday night, when Lord Shoreman and Mr. Worthing were dining with me, eight bottles of champagne are entered as having been consumed.",
+            "speaker": "Algernon",
+            "t": 129.9
+          },
+          {
+            "text": "Yes, sir; eight bottles and a pint.",
+            "speaker": "Lane",
+            "t": 144.8
+          },
+          {
+            "text": "Why is it that at a bachelor's establishment the servants invariably drink the champagne? I ask merely for information.",
+            "speaker": "Algernon",
+            "t": 148.0
+          },
+          {
+            "text": "I attribute it to the superior quality of the wine, sir. I have often observed that in married households the champagne is rarely of a first-rate brand.",
+            "speaker": "Lane",
+            "t": 157.6
+          }
+        ],
+        "keyPoints": [
+          "Algernon notices that eight bottles of champagne were recorded as drunk at one dinner",
+          "He asks why servants in a bachelor's home always drink the champagne",
+          "Lane blames the good quality of the wine there",
+          "He says champagne in married households is usually not very good"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "What is Lane quietly admitting with his answer?",
+        "options": [
+          "The servants drink it because the wine in a bachelor's home is worth drinking.",
+          "Lord Shoreman and Mr. Worthing drank all eight bottles themselves.",
+          "Married people drink much more champagne than bachelors do.",
+          "Algernon should start buying a cheaper brand of champagne."
+        ],
+        "answerIndex": 0,
+        "explanation": "「ワインの質が良いからです」は、使用人が飲んだことを否定せず、良い酒だから飲んだと遠回しに認めている。既婚の家のシャンパンは安物だから（飲む気にならない）、という理屈。B は本文の名前を使った引っかけ（主人たちが飲んだとは言っていない）。D はシャンパンの銘柄の話に引っかけたもの。"
+      }
+    },
+    {
+      "id": "bk-earnest-02",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Lane on marriage",
+        "situation": "戯曲。アルジャーノンと執事レーンの会話（前の場面の続き）",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 167.5,
+          "end": 200.8,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "Good heavens! Is marriage so demoralising as that?",
+            "speaker": "Algernon",
+            "t": 167.5
+          },
+          {
+            "text": "I believe it is a very pleasant state, sir. I have had very little experience of it myself up to the present. I have only been married once. That was in consequence of a misunderstanding between myself and a young person.",
+            "speaker": "Lane",
+            "t": 172.9
+          },
+          {
+            "text": "I don't know that I am much interested in your family life, Lane.",
+            "speaker": "Algernon",
+            "t": 189.7
+          },
+          {
+            "text": "No, sir; it is not a very interesting subject. I never think of it myself.",
+            "speaker": "Lane",
+            "t": 195.1
+          }
+        ],
+        "keyPoints": [
+          "Algernon jokes that marriage seems to make people's standards worse",
+          "Lane says marriage is pleasant but he has little experience of it",
+          "He describes his one marriage as the result of a misunderstanding",
+          "Algernon shows no interest, and Lane agrees he never thinks about it"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "attitude",
+        "question": "How does Lane talk about his own marriage?",
+        "options": [
+          "With deep regret, as if it ruined his life.",
+          "Calmly and almost indifferently, as if it hardly matters to him.",
+          "Proudly, because he thinks marriage is a very pleasant state.",
+          "Angrily, because Algernon asked about his private life."
+        ],
+        "answerIndex": 1,
+        "explanation": "結婚を「誤解の結果」と淡々と言い、「自分でも考えたことがない」と流す、無頓着な態度が笑いどころ。C は本文の a very pleasant state を使った引っかけ（一般論として言っただけで、自分の結婚を誇ってはいない）。D：聞いたのはアルジャーノンで、レーンは怒っていない。"
+      }
+    },
+    {
+      "id": "bk-earnest-03",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Romance and proposals",
+        "situation": "戯曲。ジャックが求婚のために上京したと打ち明ける",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 354.8,
+          "end": 398.4,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "I am in love with Gwendolen. I have come up to town expressly to propose to her.",
+            "speaker": "Jack",
+            "t": 354.8
+          },
+          {
+            "text": "I thought you had come up for pleasure? I call that business.",
+            "speaker": "Algernon",
+            "t": 362.5
+          },
+          {
+            "text": "How utterly unromantic you are!",
+            "speaker": "Jack",
+            "t": 367.2
+          },
+          {
+            "text": "I really don't see anything romantic in proposing. It is very romantic to be in love. But there is nothing romantic about a definite proposal. Why, one may be accepted. One usually is, I believe. Then the excitement is all over. The very essence of romance is uncertainty. If ever I get married, I'll certainly try to forget the fact.",
+            "speaker": "Algernon",
+            "t": 370.5
+          }
+        ],
+        "keyPoints": [
+          "Jack has come to London to propose to Gwendolen",
+          "Algernon says proposing is business, not pleasure",
+          "He thinks being in love is romantic but a proposal is not, because you might be accepted and the excitement would end",
+          "For him, romance depends on uncertainty"
+        ]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "Jack says he's come to London to propose to Gwendolen, but Algernon calls that business, arguing that being in love is romantic while a proposal isn't, because once you're accepted the uncertainty, and the excitement, is gone."
+      }
+    },
+    {
+      "id": "bk-earnest-04",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "The cucumber sandwiches",
+        "situation": "戯曲。お茶の用意されたテーブルで",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 420.5,
+          "end": 462.8,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "Please don't touch the cucumber sandwiches. They are ordered specially for Aunt Augusta. [Takes one and eats it.]",
+            "speaker": "Algernon",
+            "t": 420.5
+          },
+          {
+            "text": "Well, you have been eating them all the time.",
+            "speaker": "Jack",
+            "t": 429.6
+          },
+          {
+            "text": "That is quite a different matter. She is my aunt. [Takes plate from below.] Have some bread and butter. The bread and butter is for Gwendolen. Gwendolen is devoted to bread and butter.",
+            "speaker": "Algernon",
+            "t": 433.3
+          },
+          {
+            "text": "[Advancing to table and helping himself.] And very good bread and butter it is too.",
+            "speaker": "Jack",
+            "t": 447.9
+          },
+          {
+            "text": "Well, my dear fellow, you need not eat as if you were going to eat it all. You behave as if you were married to her already.",
+            "speaker": "Algernon",
+            "t": 454.3
+          }
+        ],
+        "keyPoints": [
+          "Algernon tells Jack not to eat the sandwiches meant for his aunt",
+          "Jack points out that Algernon has been eating them himself",
+          "Algernon says it is different because she is his aunt",
+          "He offers Jack bread and butter, then complains that Jack eats too much of it"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "What makes Algernon's reply \"That is quite a different matter. She is my aunt.\" funny?",
+        "options": [
+          "It is a serious family rule that Jack doesn't understand.",
+          "It is no real reason at all; he simply excuses himself from his own rule.",
+          "He is worried that his aunt will be angry with Jack.",
+          "He wants to save the sandwiches for Gwendolen."
+        ],
+        "answerIndex": 1,
+        "explanation": "自分の叔母だから自分は食べてよい、という理屈になっていない言い訳で、ジャックに課したルールを自分だけ破っている。D はサンドイッチではなくバター付きパンが Gwendolen 用、という本文の取り違えを狙った選択肢。"
+      }
+    },
+    {
+      "id": "bk-earnest-05",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "The cigarette case",
+        "situation": "戯曲。アルジャーノンがジャックのシガレットケースの中の文字を読んだ",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 583.8,
+          "end": 639.0,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "Of course it's mine. [Moving to him.] You have seen me with it a hundred times, and you have no right whatsoever to read what is written inside. It is a very ungentlemanly thing to read a private cigarette case.",
+            "speaker": "Jack",
+            "t": 583.8
+          },
+          {
+            "text": "Oh! it is absurd to have a hard and fast rule about what one should read and what one shouldn't. More than half of modern culture depends on what one shouldn't read.",
+            "speaker": "Algernon",
+            "t": 600.2
+          },
+          {
+            "text": "I am quite aware of the fact, and I don't propose to discuss modern culture. It isn't the sort of thing one should talk of in private. I simply want my cigarette case back.",
+            "speaker": "Jack",
+            "t": 611.6
+          },
+          {
+            "text": "Yes; but this isn't your cigarette case. This cigarette case is a present from some one of the name of Cecily, and you said you didn't know any one of that name.",
+            "speaker": "Algernon",
+            "t": 623.7
+          }
+        ],
+        "keyPoints": [
+          "Jack demands his cigarette case back and says reading the inscription is ungentlemanly",
+          "Algernon jokes that modern culture depends on reading what one shouldn't",
+          "Algernon says the case is a present from someone called Cecily",
+          "Jack had claimed he didn't know anyone called Cecily"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "next",
+        "question": "Jack has been caught out. What does he say next?",
+        "options": [
+          "Well, if you want to know, Cecily happens to be my aunt.",
+          "All right, I admit it. I have been lying to everyone for years.",
+          "Then keep it. I don't care about the cigarette case anymore.",
+          "Modern culture has nothing to do with Cecily."
+        ],
+        "answerIndex": 0,
+        "explanation": "嘘がばれたジャックは、白状せずに新しい言い訳（セシリーは叔母だ）を即座に作る。この先もごまかしを重ねるのが話の流れ。B は早すぎる白状、C はケースを取り返したがっている流れと逆、D は直前の modern culture の語を使った引っかけ。"
+      }
+    },
+    {
+      "id": "bk-earnest-06",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Ernest or Jack?",
+        "situation": "戯曲。シガレットケースの中の名刺をめぐって",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 737.1,
+          "end": 790.7,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "It isn't Ernest; it's Jack.",
+            "speaker": "Jack",
+            "t": 737.1
+          },
+          {
+            "text": "You have always told me it was Ernest. I have introduced you to every one as Ernest. You answer to the name of Ernest. You look as if your name was Ernest. You are the most earnest-looking person I ever saw in my life. It is perfectly absurd your saying that your name isn't Ernest. It's on your cards. Here is one of them. [Taking it from case.] 'Mr. Ernest Worthing, B. 4, The Albany.' I'll keep this as a proof that your name is Ernest if ever you attempt to deny it to me, or to Gwendolen, or to any one else. [Puts the card in his pocket.]",
+            "speaker": "Algernon",
+            "t": 741.8
+          },
+          {
+            "text": "Well, my name is Ernest in town and Jack in the country, and the cigarette case was given to me in the country.",
+            "speaker": "Jack",
+            "t": 784.6
+          }
+        ],
+        "keyPoints": [
+          "Jack says his real name is Jack, not Ernest",
+          "Algernon insists everyone knows him as Ernest and keeps his card as proof",
+          "Jack explains he uses Ernest in London and Jack in the country"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "Well, my name is Ernest in town and Jack in the country, and the cigarette case was given to me in the country.",
+        "modelAnswer": "In London I go by Ernest, but out in the countryside I'm Jack, and that's where someone gave me the cigarette case."
+      }
+    },
+    {
+      "id": "bk-jeeves-01",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "The check suit",
+        "situation": "短編小説。語り手バーティーと執事ジーヴスの話",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 79.1,
+          "end": 141.5,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "As an instance of what I mean, I remember meeting Monty Byng in Bond Street one morning, looking the last word in a grey check suit, and I felt I should never be happy till I had one like it. I dug the address of the tailors out of him, and had them working on the thing inside the hour.",
+            "t": 79.1
+          },
+          {
+            "text": "\"Jeeves,\" I said that evening. \"I'm getting a check suit like that one of Mr. Byng's.\"",
+            "t": 99.3
+          },
+          {
+            "text": "\"Injudicious, sir,\" he said firmly. \"It will not become you.\"",
+            "t": 107.4
+          },
+          {
+            "text": "\"What absolute rot! It's the soundest thing I've struck for years.\"",
+            "t": 112.0
+          },
+          {
+            "text": "\"Unsuitable for you, sir.\"",
+            "t": 118.3
+          },
+          {
+            "text": "Well, the long and the short of it was that the confounded thing came home, and I put it on, and when I caught sight of myself in the glass I nearly swooned. Jeeves was perfectly right. I looked a cross between a music-hall comedian and a cheap bookie. Yet Monty had looked fine in absolutely the same stuff.",
+            "t": 121.2
+          }
+        ],
+        "keyPoints": [
+          "The narrator saw a friend's stylish check suit and ordered one just like it",
+          "Jeeves firmly said it would not suit him",
+          "The narrator ignored the advice",
+          "When the suit arrived it looked terrible on him, so Jeeves had been right"
+        ]
+      },
+      "task": {
+        "kind": "summary",
+        "modelAnswer": "After seeing a friend in a smart check suit, the narrator ordered the same one, ignoring Jeeves's warning that it wouldn't suit him, and when he tried it on he looked awful, proving Jeeves right."
+      }
+    },
+    {
+      "id": "bk-jeeves-02",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "A tip on a horse race",
+        "situation": "短編小説。語り手が競馬の情報をジーヴスに教える",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 156.5,
+          "end": 187.0,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "There was the matter of that tip on the \"Lincolnshire.\" I forget now how I got it, but it had the aspect of being the real, red-hot tabasco.",
+            "t": 156.5
+          },
+          {
+            "text": "\"Jeeves,\" I said, for I'm fond of the man, and like to do him a good turn when I can, \"if you want to make a bit of money have something on Wonderchild for the 'Lincolnshire.'\"",
+            "t": 166.9
+          },
+          {
+            "text": "He shook his head.",
+            "t": 178.0
+          },
+          {
+            "text": "\"I'd rather not, sir.\"",
+            "t": 179.7
+          },
+          {
+            "text": "\"But it's the straight goods. I'm going to put my shirt on him.\"",
+            "t": 181.9
+          }
+        ],
+        "keyPoints": [
+          "The narrator got a tip about a horse race",
+          "He tells Jeeves to bet on a horse called Wonderchild",
+          "Jeeves refuses",
+          "The narrator insists and plans to bet a lot of money"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "next",
+        "question": "What does Jeeves most likely say next?",
+        "options": [
+          "\"I do not recommend it, sir. The animal is not intended to win.\"",
+          "\"Very good, sir. I shall put my shirt on him as well.\"",
+          "\"I'm afraid I know nothing whatever about horses, sir.\"",
+          "\"Then allow me to buy you a new shirt, sir.\""
+        ],
+        "answerIndex": 0,
+        "explanation": "ジーヴスは何でも知っている人物として描かれており、この馬は勝たせるつもりがない（八百長で2着狙い）と見抜いている。put my shirt on him は「有り金を全部賭ける」という慣用句で、D はそれを文字通りに取った引っかけ。B は直前に断った態度と合わない。"
+      }
+    },
+    {
+      "id": "bk-jeeves-03",
+      "passage": {
+        "level": "C1",
+        "genre": "narration",
+        "title": "The brains of the establishment",
+        "situation": "短編小説。賭けの結果のあと",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 195.8,
+          "end": 245.7,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "Perfect piffle, I thought, of course. How the deuce could Jeeves know anything about it? Still, you know what happened. Wonderchild led till he was breathing on the wire, and then Banana Fritter came along and nosed him out. I went straight home and rang for Jeeves.",
+            "t": 195.8
+          },
+          {
+            "text": "\"After this,\" I said, \"not another step for me without your advice. From now on consider yourself the brains of the establishment.\"",
+            "t": 213.9
+          },
+          {
+            "text": "\"Very good, sir. I shall endeavour to give satisfaction.\"",
+            "t": 223.3
+          },
+          {
+            "text": "And he has, by Jove! I'm a bit short on brain myself; the old bean would appear to have been constructed more for ornament than for use, don't you know; but give me five minutes to talk the thing over with Jeeves, and I'm game to advise any one about anything.",
+            "t": 228.5
+          }
+        ],
+        "keyPoints": [
+          "The narrator didn't believe Jeeves, but Wonderchild lost at the very end",
+          "He tells Jeeves he will now follow his advice in everything",
+          "He admits he is not very clever himself",
+          "With Jeeves's help he feels ready to advise anyone"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "vocab",
+        "question": "What does the narrator mean by \"the old bean would appear to have been constructed more for ornament than for use\"?",
+        "options": [
+          "He admits, half-jokingly, that he isn't very clever.",
+          "He thinks he is good-looking but tired after the race.",
+          "He is talking about an expensive old hat he likes to wear.",
+          "He is proud that he can advise anyone about anything."
+        ],
+        "answerIndex": 0,
+        "explanation": "old bean は「頭」のくだけた言い方。頭は「使うためより飾りのために作られたらしい」＝自分は頭が良くない、と冗談めかして認めている。D は後半の I'm game to advise any one about anything を使った引っかけ（それはジーヴスに相談できればの話）。"
+      }
+    },
+    {
+      "id": "bk-jeeves-04",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "The trouble with portraits",
+        "situation": "短編小説。語り手の友人で画家のコーキーの紹介",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 329.1,
+          "end": 358.3,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "Corky was one of the artists. A portrait-painter, he called himself, but he hadn't painted any portraits. He was sitting on the side-lines with a blanket over his shoulders, waiting for a chance to get into the game.",
+            "t": 329.1
+          },
+          {
+            "text": "You see, the catch about portrait-painting, I've looked into the thing a bit, is that you can't start painting portraits till people come along and ask you to, and they won't come and ask you to until you've painted a lot first.",
+            "t": 342.1
+          },
+          {
+            "text": "This makes it kind of difficult for a chappie.",
+            "t": 355.4
+          }
+        ],
+        "keyPoints": [
+          "Corky calls himself a portrait painter but has never painted a portrait",
+          "He is waiting for a chance to start",
+          "Nobody asks you to paint portraits until you have painted many, but you can't paint them until someone asks"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "You see, the catch about portrait-painting, I've looked into the thing a bit, is that you can't start painting portraits till people come along and ask you to, and they won't come and ask you to until you've painted a lot first.",
+        "modelAnswer": "The problem with being a portrait painter is that nobody will hire you until you've already done lots of portraits, but you can't do any until somebody hires you."
+      }
+    },
+    {
+      "id": "bk-jeeves-05",
+      "passage": {
+        "level": "C1",
+        "genre": "narration",
+        "title": "The rich uncle",
+        "situation": "短編小説。コーキーと金持ちの叔父の関係",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 391.6,
+          "end": 453.4,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "Now, a great many fellows think that having a rich uncle is a pretty soft snap: but, according to Corky, such is not the case. Corky's uncle was a robust sort of cove, who looked like living for ever. He was fifty-one, and it seemed as if he might go to par. It was not this, however, that distressed poor old Corky, for he was not bigoted and had no objection to the man going on living. What Corky kicked at was the way the above Worple used to harry him.",
+            "t": 391.6
+          },
+          {
+            "text": "Corky's uncle, you see, didn't want him to be an artist. He didn't think he had any talent in that direction. He was always urging him to chuck Art and go into the jute business and start at the bottom and work his way up.",
+            "t": 423.5
+          },
+          {
+            "text": "Jute had apparently become a sort of obsession with him. He seemed to attach almost a spiritual importance to it.",
+            "t": 437.9
+          },
+          {
+            "text": "And what Corky said was that, while he didn't know what they did at the bottom of the jute business, instinct told him that it was something too beastly for words.",
+            "t": 444.4
+          }
+        ],
+        "keyPoints": [
+          "People think a rich uncle makes life easy, but Corky disagrees",
+          "His problem is not that his uncle is healthy but that the uncle keeps pressuring him",
+          "His uncle doesn't think he has talent and wants him to quit art",
+          "The uncle wants him to join the jute business and start at the bottom",
+          "Corky dreads the idea without even knowing what the work is"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "attitude",
+        "question": "How does Corky feel about starting at the bottom of the jute business?",
+        "options": [
+          "He dreads it, even though he has no idea what the work involves.",
+          "He is curious about it because his uncle treats it as almost spiritual.",
+          "He would accept it if his uncle gave him a bigger allowance.",
+          "He thinks it is a soft snap compared with being an artist."
+        ],
+        "answerIndex": 0,
+        "explanation": "何をするのか知らないのに「本能的にひどいものだと分かる」と言っている＝中身も知らずに嫌がっている、という可笑しさ。B は叔父側の spiritual importance、D は冒頭の soft snap（金持ちの叔父がいると楽、という世間の見方）を使った引っかけ。"
+      }
+    },
+    {
+      "id": "bk-gatsby-01",
+      "passage": {
+        "level": "C2",
+        "genre": "narration",
+        "title": "My father's advice",
+        "situation": "長編小説の書き出し。語り手ニックの回想",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_01_fitzgerald_64kb.mp3",
+          "start": 19.9,
+          "end": 59.1,
+          "credit": "LibriVox (read by Kara Shallenberg)"
+        },
+        "work": {
+          "title": "The Great Gatsby",
+          "author": "F. Scott Fitzgerald",
+          "year": 1925,
+          "textUrl": "https://www.gutenberg.org/ebooks/64317"
+        },
+        "lines": [
+          {
+            "text": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since.",
+            "t": 19.9
+          },
+          {
+            "text": "\"Whenever you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages that you've had.\"",
+            "t": 27.8
+          },
+          {
+            "text": "He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more than that. In consequence, I'm inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores.",
+            "t": 36.0
+          }
+        ],
+        "keyPoints": [
+          "The narrator's father gave him advice he still thinks about",
+          "Before criticizing others, remember they haven't had the same advantages",
+          "As a result he avoids judging people",
+          "This habit draws interesting people to him, but also boring ones"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "just remember that all the people in this world haven't had the advantages that you've had.",
+        "modelAnswer": "keep in mind that not everyone has been as lucky or privileged as you."
+      }
+    },
+    {
+      "id": "bk-gatsby-02",
+      "passage": {
+        "level": "C2",
+        "genre": "narration",
+        "title": "The limit of tolerance",
+        "situation": "長編小説の書き出し。語り手ニックがギャツビーについて語る",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_01_fitzgerald_64kb.mp3",
+          "start": 128.9,
+          "end": 194.1,
+          "credit": "LibriVox (read by Kara Shallenberg)"
+        },
+        "work": {
+          "title": "The Great Gatsby",
+          "author": "F. Scott Fitzgerald",
+          "year": 1925,
+          "textUrl": "https://www.gutenberg.org/ebooks/64317"
+        },
+        "lines": [
+          {
+            "text": "And, after boasting this way of my tolerance, I come to the admission that it has a limit. Conduct may be founded on the hard rock or the wet marshes, but after a certain point I don't care what it's founded on.",
+            "t": 128.9
+          },
+          {
+            "text": "When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever; I wanted no more riotous excursions with privileged glimpses into the human heart.",
+            "t": 143.4
+          },
+          {
+            "text": "Only Gatsby, the man who gives his name to this book, was exempt from my reaction, Gatsby, who represented everything for which I have an unaffected scorn.",
+            "t": 160.9
+          },
+          {
+            "text": "If personality is an unbroken series of successful gestures, then there was something gorgeous about him, some heightened sensitivity to the promises of life, as if he were related to one of those intricate machines that register earthquakes ten thousand miles away.",
+            "t": 174.6
+          }
+        ],
+        "keyPoints": [
+          "The narrator admits his tolerance has a limit",
+          "After returning from the East he wanted people to behave properly",
+          "Gatsby was the only exception",
+          "He scorns what Gatsby stood for, yet sees something gorgeous in him"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "attitude",
+        "question": "How does the narrator feel about Gatsby?",
+        "options": [
+          "He despises what Gatsby stood for, yet admires something rare in him.",
+          "He feels nothing but scorn for Gatsby.",
+          "He admires Gatsby completely and wants to be like him.",
+          "He has lost all interest in Gatsby since coming back from the East."
+        ],
+        "answerIndex": 0,
+        "explanation": "ギャツビーは「自分が心から軽蔑するものすべてを体現していた」のに、彼だけは例外で「何か素晴らしいもの」があったと言う、相反する気持ち。B は scorn だけを拾った半分正解、D は East から戻って嫌気がさした、という部分（ギャツビー以外への反応）の取り違え。"
+      }
+    }
+  ]
+}

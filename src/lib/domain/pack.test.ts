@@ -1,11 +1,12 @@
 import { describe, expect, it } from "vitest";
-import { parsePack, parseQuestion, transcriptText } from "./pack";
+import { parsePack, parseQuestion, parseSource, transcriptText } from "./pack";
 
 const passage = {
   level: "B1",
   genre: "dialogue",
   title: "Lunch",
   situation: "同僚との会話",
+  source: { kind: "youtube", videoId: "dQw4w9WgXcQ", start: 10, end: 40, channel: "Ch", videoTitle: "V" },
   lines: [
     { speaker: "Amy", text: "Want to grab lunch?" },
     { speaker: "Ben", text: "Sorry, I have a meeting at noon." },
@@ -63,6 +64,7 @@ describe("parsePack", () => {
     });
     expect(r.pack?.questions).toHaveLength(1);
     expect(r.skipped).toBe(2);
+    expect(r.skippedIds).toEqual(["q1", "bad"]);
   });
   it("版が違えば null", () => {
     expect(parsePack({ version: 2, id: "p", title: "P", questions: [] }).pack).toBeNull();
@@ -74,5 +76,39 @@ describe("transcriptText", () => {
     expect(transcriptText(parseQuestion(choice)!.passage)).toBe(
       "Amy: Want to grab lunch?\nBen: Sorry, I have a meeting at noon.",
     );
+  });
+});
+
+describe("parseSource", () => {
+  const yt = { kind: "youtube", videoId: "dQw4w9WgXcQ", start: 10, end: 40, channel: "Ch", videoTitle: "V" };
+  it("YouTube・音声・本文のみを読む", () => {
+    expect(parseSource(yt)?.kind).toBe("youtube");
+    expect(parseSource({ kind: "audio", url: "https://archive.org/a.mp3", start: 0, end: 30, credit: "LibriVox" })?.kind).toBe("audio");
+    expect(parseSource({ kind: "text" })).toEqual({ kind: "text" });
+  });
+  it("区間がおかしい・長すぎるものは捨てる", () => {
+    expect(parseSource({ ...yt, end: 10 })).toBeNull();
+    expect(parseSource({ ...yt, start: -1 })).toBeNull();
+    expect(parseSource({ ...yt, end: 700 })).toBeNull();
+  });
+  it("動画 ID の形・URL の形を確かめる", () => {
+    expect(parseSource({ ...yt, videoId: "short" })).toBeNull();
+    expect(parseSource({ kind: "audio", url: "http://x/a.mp3", start: 0, end: 3, credit: "c" })).toBeNull();
+  });
+});
+
+describe("parseQuestion（本と時刻）", () => {
+  it("行の時刻と書誌情報を読み、壊れていたら捨てる", () => {
+    const q = parseQuestion({
+      ...choice,
+      passage: { ...passage, lines: [{ text: "Hi.", t: 12.5 }], work: { title: "Book", author: "A", year: 1925 } },
+    });
+    expect(q?.passage.lines[0].t).toBe(12.5);
+    expect(q?.passage.work?.year).toBe(1925);
+    expect(parseQuestion({ ...choice, passage: { ...passage, lines: [{ text: "Hi.", t: -1 }] } })).toBeNull();
+    expect(parseQuestion({ ...choice, passage: { ...passage, work: { title: "B" } } })).toBeNull();
+  });
+  it("source がなければ捨てる", () => {
+    expect(parseQuestion({ ...choice, passage: { ...passage, source: undefined } })).toBeNull();
   });
 });
