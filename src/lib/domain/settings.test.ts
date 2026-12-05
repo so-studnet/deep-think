@@ -8,7 +8,7 @@ describe("parseSettings", () => {
     expect(parseSettings(JSON.stringify({ level: "Z9", rate: 5 }))).toEqual(SETTINGS_DEFAULT);
   });
   it("正しい値は読む", () => {
-    expect(parseSettings(JSON.stringify({ level: "B2", rate: 0.8 }))).toEqual({ level: "B2", rate: 0.8 });
+    expect(parseSettings(JSON.stringify({ level: "B2", rate: 0.75 }))).toEqual({ level: "B2", rate: 0.75 });
   });
   it("以前の版で保存した合言葉は読み捨てる", () => {
     expect(parseSettings(JSON.stringify({ level: "B2", passcode: "old", rate: 1 }))).toEqual({ level: "B2", rate: 1 });

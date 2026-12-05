@@ -2,9 +2,9 @@
 
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { speakLines, speechSupported, stopSpeaking } from "@/lib/speech";
+import { RATES } from "@/lib/domain/settings";
 import type { Line } from "@/lib/domain/types";
 
-const RATES = [0.8, 1, 1.2] as const;
 const noopSubscribe = () => () => {};
 
 export function Player({

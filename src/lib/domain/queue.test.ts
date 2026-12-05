@@ -4,7 +4,7 @@ import type { Attempt, Question } from "./types";
 
 const q = (id: string): Question => ({
   id,
-  passage: { level: "B1", genre: "monologue", title: id, situation: "-", lines: [{ text: "x" }], keyPoints: ["x"] },
+  passage: { level: "B1", genre: "monologue", title: id, situation: "-", source: { kind: "text" }, lines: [{ text: "x" }], keyPoints: ["x"] },
   task: { kind: "summary", modelAnswer: "x" },
 });
 const choiceAt = (questionId: string, at: string, correct: boolean): Attempt => ({

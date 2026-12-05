@@ -11,6 +11,8 @@ const MESSAGES: Record<string, string> = {
   rate_limited: "AI の利用回数の上限に達しました。少し待ってから試してください。",
   bad_output: "AI の返答を読み取れませんでした。",
   upstream: "AI サービスでエラーが起きました。",
+  bad_question: "問題の形式が正しくないため採点できません。",
+  passage_too_long: "本文が長すぎるため採点できません。",
 };
 
 export async function requestGrade(req: GradeRequest): Promise<GradeOutcome> {

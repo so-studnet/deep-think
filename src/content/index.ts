@@ -1,16 +1,11 @@
 import { parsePack } from "@/lib/domain/pack";
-import type { Question } from "@/lib/domain/types";
-import b1Daily from "./packs/b1-daily.json";
-import b2Conversation from "./packs/b2-conversation.json";
-import c1Natural from "./packs/c1-natural.json";
-import starter from "./packs/starter.json";
+import type { Pack } from "@/lib/domain/types";
 
-// 同梱のパック。新しいパックはここと RAW_PACKS に足す。
-export const RAW_PACKS: Record<string, unknown> = {
-  starter,
-  "b1-daily": b1Daily,
-  "b2-conversation": b2Conversation,
-  "c1-natural": c1Natural,
-};
+// リポジトリに同梱するパック（版権の切れた本など、公開してよいものだけ）。
+// YouTube の字幕から作ったパックは同梱せず、アプリの「設定 → パック」から読み込む。
+// 新しいパックは src/content/packs/<名前>.json に置き、ここに足す。
+export const RAW_PACKS: Record<string, unknown> = {};
 
-export const QUESTIONS: Question[] = Object.values(RAW_PACKS).flatMap((raw) => parsePack(raw).pack?.questions ?? []);
+export const BUNDLED_PACKS: Pack[] = Object.values(RAW_PACKS)
+  .map((raw) => parsePack(raw).pack)
+  .filter((p): p is Pack => p !== null);

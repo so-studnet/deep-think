@@ -9,7 +9,8 @@ export type Settings = { level: LevelSetting; rate: number };
 
 export const SETTINGS_DEFAULT: Settings = { level: "auto", rate: 1 };
 
-export const RATES = [0.8, 0.9, 1, 1.1, 1.2] as const;
+/** 再生速度。YouTube は 0.25 刻みしか使えないのでそろえる。 */
+export const RATES = [0.75, 1, 1.25] as const;
 
 export function parseSettings(raw: string | null): Settings {
   if (!raw) return SETTINGS_DEFAULT;

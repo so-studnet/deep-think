@@ -26,7 +26,8 @@ export type Grading = {
 
 export type FollowUp = { question: string; reply: string };
 
-export type GradeRequest = { questionId: string; answer: string; followUp?: FollowUp };
+/** 採点の依頼。読み込んだパックの問題はサーバーにないので、問題そのものを送る。 */
+export type GradeRequest = { question: Question; answer: string; followUp?: FollowUp };
 
 export const MAX_ANSWER_LENGTH = 1000;
 
@@ -73,8 +74,13 @@ export function buildMessages(q: Question, answer: string, followUp?: FollowUp):
       : q.task.kind === "paraphrase"
         ? `Paraphrase this sentence from the passage: "${q.task.target}"`
         : "";
+  const src = q.passage.work
+    ? `from the book "${q.passage.work.title}" by ${q.passage.work.author}${q.passage.work.year ? ` (${q.passage.work.year})` : ""}`
+    : q.passage.source.kind === "youtube"
+      ? `from a YouTube video (transcript; spoken English)`
+      : "";
   const lines = [
-    `Passage (${q.passage.genre}):`,
+    `Passage (${q.passage.genre}${src ? `, ${src}` : ""}):`,
     transcriptText(q.passage),
     "",
     `Task: ${task}`,

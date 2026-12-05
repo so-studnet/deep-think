@@ -1,24 +1,37 @@
 "use client";
 
-import { useState } from "react";
-import { QUESTIONS } from "@/content";
+import Link from "next/link";
+import { useRef, useState } from "react";
+import { nudge } from "@/lib/domain/clip";
 import type { FollowUp, Grading } from "@/lib/domain/grading";
 import { poolFor, resolveLevel } from "@/lib/domain/level";
 import { pickNext } from "@/lib/domain/queue";
 import { shuffledOrder } from "@/lib/domain/shuffle";
 import { todayStats } from "@/lib/domain/stats";
-import type { Attempt, ChoiceTask, Question, SelfCheck } from "@/lib/domain/types";
+import type { Attempt, ChoiceTask, Passage, Question, SelfCheck } from "@/lib/domain/types";
 import { requestGrade } from "@/lib/grade-client";
-import { newId, update, updateSettings, useSaved, useSettings } from "@/lib/store";
+import {
+  newId,
+  update,
+  updateAdjust,
+  updateSettings,
+  useAdjust,
+  useQuestions,
+  useSaved,
+  useSettings,
+} from "@/lib/store";
 import { useNowMinute } from "@/lib/use-now";
 import { GradingView } from "./grading-view";
-import { Player } from "./player";
+import { MediaPlayer, type MediaHandle } from "./media-player";
 
 export const KIND_LABEL: Record<string, string> = {
   summary: "要約",
   paraphrase: "言い換え",
   gist: "要点",
+  detail: "細部",
   intent: "意図",
+  attitude: "態度",
+  implication: "言外の意味",
   vocab: "語の意味",
   next: "次のひと言",
 };
@@ -31,6 +44,9 @@ type TextAttempt = Extract<Attempt, { kind: "summary" | "paraphrase" }>;
 export function Practice() {
   const { attempts } = useSaved();
   const settings = useSettings();
+  const QUESTIONS = useQuestions();
+  const adjust = useAdjust();
+  const media = useRef<MediaHandle>(null);
   const [currentId, setCurrentId] = useState<string | null>(null);
   const [answered, setAnswered] = useState<Attempt | null>(null);
   const [transcriptShown, setTranscriptShown] = useState(false);
@@ -43,7 +59,16 @@ export function Practice() {
   const stats =
     now === null ? null : todayStats(attempts, new Date(now).toISOString(), new Date(now).getTimezoneOffset());
 
-  if (!current) return <p className="p-6">問題がありません。</p>;
+  if (!current) {
+    return (
+      <div className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-3 px-4 pt-8">
+        <p className="font-semibold">問題がありません。</p>
+        <p className="text-sm">
+          問題のパック（JSON ファイル）を <Link href="/settings" className="underline underline-offset-4">設定 → パック</Link> から読み込んでください。
+        </p>
+      </div>
+    );
+  }
 
   const save = (a: Attempt) => {
     setCurrentId(current.id); // 解答で出題順が変わっても、この問題を表示し続ける
@@ -100,22 +125,33 @@ export function Practice() {
           <span className="truncate">{passage.situation}</span>
         </div>
 
-        <Player
+        <MediaPlayer
           key={current.id}
-          lines={passage.lines}
+          ref={media}
+          passage={passage}
           rate={settings.rate}
           onRate={(rate) => updateSettings((s) => ({ ...s, rate }))}
+          shift={adjust[current.id]}
+          onNudge={(edge, delta) => updateAdjust((a) => nudge(a, current.id, edge, delta))}
+          onReset={() =>
+            updateAdjust((a) => {
+              const rest = { ...a };
+              delete rest[current.id];
+              return rest;
+            })
+          }
         />
+        <Credit passage={passage} />
 
         {showTranscript ? (
-          <Transcript question={current} />
+          <Transcript question={current} onPlayLine={(start, end) => media.current?.playRange(start, end)} />
         ) : (
           <button
             type="button"
             onClick={() => setTranscriptShown(true)}
             className="self-start text-sm underline underline-offset-4"
           >
-            本文を見る
+            {passage.work ? "本文を見る（読んで解く）" : "本文を見る"}
           </button>
         )}
       </section>
@@ -155,12 +191,70 @@ export function Practice() {
   );
 }
 
-export function Transcript({ question }: { question: Question }) {
+/** 素材の出どころ（チャンネル・本の書誌）。 */
+export function Credit({ passage }: { passage: Passage }) {
+  const { source, work } = passage;
+  if (source.kind === "youtube") {
+    return (
+      <p className="text-xs">
+        <a
+          href={`https://www.youtube.com/watch?v=${source.videoId}&t=${Math.floor(source.start)}s`}
+          target="_blank"
+          rel="noreferrer"
+          className="underline underline-offset-2"
+          lang="en"
+        >
+          {source.channel} · {source.videoTitle}
+        </a>
+      </p>
+    );
+  }
+  if (!work) return null;
+  return (
+    <p className="text-xs" lang="en">
+      {work.textUrl ? (
+        <a href={work.textUrl} target="_blank" rel="noreferrer" className="underline underline-offset-2">
+          <i>{work.title}</i>
+        </a>
+      ) : (
+        <i>{work.title}</i>
+      )}{" "}
+      by {work.author}
+      {work.year ? ` (${work.year})` : ""}
+      {source.kind === "audio" && <span> · audio: {source.credit}</span>}
+    </p>
+  );
+}
+
+/** 本文の次の行の時刻（なければ区間の終わり）。 */
+function lineEnd(passage: Passage, i: number): number | null {
+  const next = passage.lines.slice(i + 1).find((l) => l.t !== undefined)?.t;
+  if (next !== undefined) return next;
+  return passage.source.kind === "text" ? null : passage.source.end;
+}
+
+export function Transcript({
+  question,
+  onPlayLine,
+}: {
+  question: Question;
+  onPlayLine?: (start: number, end: number) => void;
+}) {
   const { passage, task } = question;
   return (
     <div className="flex flex-col gap-1.5 rounded-2xl bg-zinc-50 p-3 leading-relaxed dark:bg-zinc-900" lang="en">
       {passage.lines.map((l, i) => (
         <p key={i}>
+          {onPlayLine && l.t !== undefined && lineEnd(passage, i) !== null && (
+            <button
+              type="button"
+              onClick={() => onPlayLine(l.t!, lineEnd(passage, i)!)}
+              aria-label="この文を聞く"
+              className="mr-1.5 inline-flex h-7 w-7 items-center justify-center rounded-full bg-indigo-100 align-middle text-xs text-indigo-700 dark:bg-indigo-950 dark:text-indigo-300"
+            >
+              ▶
+            </button>
+          )}
           {l.speaker && <span className="font-semibold">{l.speaker}: </span>}
           {task.kind === "paraphrase" && l.text.includes(task.target) ? (
             <Highlight text={l.text} target={task.target} />
@@ -272,7 +366,7 @@ function TextArea({
     const answer = text.trim();
     if (!answer || busy) return;
     setBusy(true);
-    const r = await requestGrade({ questionId: question.id, answer });
+    const r = await requestGrade({ question, answer });
     setBusy(false);
     setError(r.ok ? null : r.message);
     onSubmit(answer, r.ok ? r.grading : null);
@@ -281,7 +375,7 @@ function TextArea({
   const submitFollowUp = async (followUp: FollowUp) => {
     if (!answered || busy) return;
     setBusy(true);
-    const r = await requestGrade({ questionId: question.id, answer: answered.answer, followUp });
+    const r = await requestGrade({ question, answer: answered.answer, followUp });
     setBusy(false);
     if (r.ok) {
       setError(null);

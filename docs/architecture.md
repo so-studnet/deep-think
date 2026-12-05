@@ -6,25 +6,26 @@
 |---|---|---|
 | 画面・サーバー処理 | Next.js 16（App Router）+ TypeScript + Tailwind CSS 4 | 画面と API（採点）を 1 つのプロジェクトで書ける |
 | 保存 | localStorage（M1〜）→ Supabase（必要になったら） | まずは無料・設定なしで触れる形に |
-| 読み上げ | ブラウザの Web Speech API | 無料。声の質は端末しだい |
+| 再生 | YouTube の埋め込みプレーヤー（IFrame Player API）、`<audio>`（LibriVox など）、本文だけならブラウザの Web Speech API | 区間だけ再生し、終わりで止める |
 | 採点 AI | Groq API（OpenAI 互換、既定モデル `llama-3.3-70b-versatile`、`GROQ_MODEL` で変更可） | 無料枠。キーはサーバー側だけで使う |
-| 問題の生成 | Claude Code のセッションで JSON パックを作る | 追加費用なし |
+| 問題の生成 | Claude Code のセッションで YouTube・本から JSON パックを作る（`.claude/skills/deep-think-pack/`） | 追加費用なし |
 | テスト | Vitest（純粋関数）、Playwright（画面の確認） | |
 | 公開 | Vercel（予定） | |
 
 ## データ
 
-- 問題：`src/content/packs/*.json`。形は `src/lib/domain/types.ts` の `Pack`。読み込み時に `parsePack` で検証し、壊れた問題は捨てる
+- 問題：パック（形式は `docs/pack-format.md`）。同梱のパック（`src/content/packs/`、版権の切れた本など公開してよいもの）と、設定画面で読み込んだパック（localStorage の `deep-think:packs:v1`。YouTube の字幕から作ったものはこちら）を合わせて使う。読み込み時に `parsePack` で検証し、壊れた問題は捨てる
+- 区間の調整：localStorage の `deep-think:clip-adjust:v1`（問題 id → 開始・終了のずれ）
 - 解答の記録：localStorage の `deep-think:v1`（`{ attempts: Attempt[] }`）。日時は UTC の ISO 文字列で保存し、表示は端末のタイムゾーン。要約・言い換えの解答には AI 採点の結果（`grading`）と問い直し（`followUp`）、採点できなかったときの自己評価（`selfCheck`）を持つ
 - 端末の設定：localStorage の `deep-think:settings:v1`（レベル設定・再生速度）
 
 ## AI 採点（`/api/grade`）
 
 ```
-ブラウザ ── POST /api/grade { questionId, answer, followUp? }
+ブラウザ ── POST /api/grade { question, answer, followUp? }
   └─ Route Handler（src/lib/server/grade-handler.ts）
        ├─ GROQ_API_KEY がなければ 503（合言葉などの利用制限はなし。自分専用のため）
-       ├─ 問題文はサーバー側の問題から引く（クライアントから受け取らない）
+       ├─ 問題はブラウザから受け取り parseQuestion で検証する（読み込んだパックはサーバーにないため。本文は 6000 字まで）
        └─ Groq に「要点ごとの判定 + 英語の添削 + 問い直しの質問」を JSON で出させる
             └─ parseGrading で検証（要点を並べ直す、壊れていたら 1 回だけやり直す）
 ```
@@ -51,13 +52,21 @@
 ```
 src/
   app/            画面（/ 練習、/history 履歴、/settings 設定）、api/grade、manifest
-  components/     Practice（1 問の流れ）、Player（読み上げ）、GradingView、History、Settings、TabBar
+  components/     Practice（1 問の流れ）、MediaPlayer（YouTube・音声の区間再生、区間の調整）、Player（読み上げ）、GradingView、History、Settings（パックの読み込み）、TabBar
   content/        問題パック（JSON）と読み込み
   lib/
     domain/       純粋関数と型（テストあり）
     server/       Groq の呼び出しと /api/grade の中身（サーバー専用）
     grade-client.ts  /api/grade の呼び出し
+    youtube.ts    IFrame Player API の読み込み
     store.ts      ブラウザ内保存
     speech.ts     読み上げ
     use-now.ts    現在時刻
 ```
+
+## 再生
+
+- YouTube：埋め込みプレーヤーを表示したまま使う（規約で隠せない）。字幕モジュールは外す（答えが見えるため）。`seekTo(start)` → 再生 → 0.1 秒ごとに現在位置を見て `end` で止める
+- 音声：`<audio>` の `currentTime` を start にして再生し、同じく end で止める。シークにはサーバーの Range 対応が要る
+- 本文の各行に `t` があれば、行の ▶ でその文から次の文の頭までを聞き直せる
+- 速度は 0.75 / 1 / 1.25（YouTube が 0.25 刻みのため）

@@ -22,8 +22,8 @@
 
 `npm run check`（テスト・lint・型チェック・ビルド）
 
-## 問題パックの追加
+## 問題パック
 
-- `src/content/packs/<名前>.json` を作り、`src/content/index.ts` の `RAW_PACKS` に足す。形は `src/lib/domain/types.ts` の `Pack`
-- 会話文中心、50〜120 語。言い換えの `target` は本文の文をそのまま入れる。選択問題の解説は日本語
-- `npm test` でパックの検証（壊れた問題がないか、id の重複）が走る
+- 作るときはプロジェクトのスキル `.claude/skills/deep-think-pack/SKILL.md` に従う。形式は `docs/pack-format.md`
+- YouTube の字幕から作ったパックはコミットしない（リポジトリは公開）。版権の切れた本のパックだけ `src/content/packs/` に置き、`src/content/index.ts` の `RAW_PACKS` に足す
+- 使った素材は `docs/used-sources.md` に記録する
