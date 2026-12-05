@@ -8,8 +8,6 @@ import { update, updateSettings, useSaved, useSettings } from "@/lib/store";
 export function SettingsView() {
   const settings = useSettings();
   const { attempts } = useSaved();
-  const [passcode, setPasscode] = useState<string | null>(null);
-  const [saved, setSaved] = useState(false);
   const [confirmReset, setConfirmReset] = useState(false);
   const levels = levelsIn(QUESTIONS);
   const auto = autoLevel(QUESTIONS, attempts);
@@ -35,36 +33,6 @@ export function SettingsView() {
           ))}
         </div>
         <p className="text-sm">自動では、直近 10 回の平均が 80% 以上になると次のレベルに上がります。</p>
-      </section>
-
-      <section className="flex flex-col gap-2">
-        <h2 className="font-semibold">AI 採点の合言葉</h2>
-        <p className="text-sm">サーバーに設定した APP_PASSCODE と同じものを入れます。この端末にだけ保存されます。</p>
-        <form
-          className="flex gap-2"
-          onSubmit={(e) => {
-            e.preventDefault();
-            updateSettings((s) => ({ ...s, passcode: (passcode ?? s.passcode).trim() }));
-            setPasscode(null);
-            setSaved(true);
-          }}
-        >
-          <input
-            type="password"
-            autoComplete="off"
-            value={passcode ?? settings.passcode}
-            onChange={(e) => {
-              setPasscode(e.target.value);
-              setSaved(false);
-            }}
-            className="h-11 flex-1 rounded-xl border-2 border-zinc-200 bg-transparent px-3 dark:border-zinc-800"
-            aria-label="合言葉"
-          />
-          <button type="submit" className="h-11 rounded-xl bg-indigo-600 px-4 text-sm font-semibold text-white">
-            保存
-          </button>
-        </form>
-        {saved && <p className="text-sm">保存しました。</p>}
       </section>
 
       <section className="flex flex-col gap-2">
