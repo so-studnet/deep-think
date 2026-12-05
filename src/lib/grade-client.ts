@@ -8,17 +8,16 @@ export type GradeOutcome =
 
 const MESSAGES: Record<string, string> = {
   not_configured: "AI 採点が未設定です（サーバーに GROQ_API_KEY がありません）。",
-  bad_passcode: "合言葉が違います。設定画面で入れ直してください。",
   rate_limited: "AI の利用回数の上限に達しました。少し待ってから試してください。",
   bad_output: "AI の返答を読み取れませんでした。",
   upstream: "AI サービスでエラーが起きました。",
 };
 
-export async function requestGrade(req: GradeRequest, passcode: string): Promise<GradeOutcome> {
+export async function requestGrade(req: GradeRequest): Promise<GradeOutcome> {
   try {
     const res = await fetch("/api/grade", {
       method: "POST",
-      headers: { "Content-Type": "application/json", "x-app-passcode": passcode },
+      headers: { "Content-Type": "application/json" },
       body: JSON.stringify(req),
     });
     const body = (await res.json().catch(() => ({}))) as { grading?: Grading; error?: string };

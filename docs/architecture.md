@@ -16,14 +16,14 @@
 
 - 問題：`src/content/packs/*.json`。形は `src/lib/domain/types.ts` の `Pack`。読み込み時に `parsePack` で検証し、壊れた問題は捨てる
 - 解答の記録：localStorage の `deep-think:v1`（`{ attempts: Attempt[] }`）。日時は UTC の ISO 文字列で保存し、表示は端末のタイムゾーン。要約・言い換えの解答には AI 採点の結果（`grading`）と問い直し（`followUp`）、採点できなかったときの自己評価（`selfCheck`）を持つ
-- 端末の設定：localStorage の `deep-think:settings:v1`（レベル設定・合言葉・再生速度）
+- 端末の設定：localStorage の `deep-think:settings:v1`（レベル設定・再生速度）
 
 ## AI 採点（`/api/grade`）
 
 ```
-ブラウザ ── POST /api/grade { questionId, answer, followUp? }（ヘッダー x-app-passcode）
+ブラウザ ── POST /api/grade { questionId, answer, followUp? }
   └─ Route Handler（src/lib/server/grade-handler.ts）
-       ├─ GROQ_API_KEY がなければ 503、合言葉（APP_PASSCODE）が違えば 401
+       ├─ GROQ_API_KEY がなければ 503（合言葉などの利用制限はなし。自分専用のため）
        ├─ 問題文はサーバー側の問題から引く（クライアントから受け取らない）
        └─ Groq に「要点ごとの判定 + 英語の添削 + 問い直しの質問」を JSON で出させる
             └─ parseGrading で検証（要点を並べ直す、壊れていたら 1 回だけやり直す）

@@ -2,29 +2,25 @@ import "server-only";
 
 import { QUESTIONS } from "@/content";
 import { MAX_ANSWER_LENGTH, type FollowUp, type Grading } from "@/lib/domain/grading";
-import { gradeWithGroq, safeEqual } from "./groq";
+import { gradeWithGroq } from "./groq";
 
 // /api/grade の中身。環境変数と fetch を外から渡してテストできる形にしている。
 
-export type GradeEnv = { GROQ_API_KEY?: string; GROQ_MODEL?: string; APP_PASSCODE?: string };
+export type GradeEnv = { GROQ_API_KEY?: string; GROQ_MODEL?: string };
 
 export type HandlerResult =
   | { status: 200; body: { grading: Grading } }
-  | { status: 400 | 401 | 404 | 429 | 502 | 503; body: { error: string; detail?: string } };
+  | { status: 400 | 404 | 429 | 502 | 503; body: { error: string; detail?: string } };
 
 const isNonEmpty = (v: unknown, max: number): v is string =>
   typeof v === "string" && v.trim() !== "" && v.length <= max;
 
 export async function handleGrade(
   body: unknown,
-  passcode: string | null,
   env: GradeEnv,
   doFetch?: typeof fetch,
 ): Promise<HandlerResult> {
   if (!env.GROQ_API_KEY) return { status: 503, body: { error: "not_configured" } };
-  if (env.APP_PASSCODE && !safeEqual(passcode ?? "", env.APP_PASSCODE)) {
-    return { status: 401, body: { error: "bad_passcode" } };
-  }
 
   if (typeof body !== "object" || body === null) return { status: 400, body: { error: "bad_request" } };
   const { questionId, answer, followUp } = body as Record<string, unknown>;

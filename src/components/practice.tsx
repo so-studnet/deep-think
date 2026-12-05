@@ -134,7 +134,6 @@ export function Practice() {
         <TextArea
           key={current.id}
           question={current}
-          passcode={settings.passcode}
           answered={answered && answered.kind !== "choice" ? answered : null}
           onSubmit={(answer, grading) => save({ ...base(), kind: task.kind, answer, ...(grading ? { grading } : {}) })}
           onUpdate={(patch) => {
@@ -248,13 +247,11 @@ const SELF_CHECKS: { value: SelfCheck; label: string }[] = [
 
 function TextArea({
   question,
-  passcode,
   answered,
   onSubmit,
   onUpdate,
 }: {
   question: Question;
-  passcode: string;
   answered: TextAttempt | null;
   onSubmit: (answer: string, grading: Grading | null) => void;
   onUpdate: (patch: Partial<TextAttempt>) => void;
@@ -275,7 +272,7 @@ function TextArea({
     const answer = text.trim();
     if (!answer || busy) return;
     setBusy(true);
-    const r = await requestGrade({ questionId: question.id, answer }, passcode);
+    const r = await requestGrade({ questionId: question.id, answer });
     setBusy(false);
     setError(r.ok ? null : r.message);
     onSubmit(answer, r.ok ? r.grading : null);
@@ -284,7 +281,7 @@ function TextArea({
   const submitFollowUp = async (followUp: FollowUp) => {
     if (!answered || busy) return;
     setBusy(true);
-    const r = await requestGrade({ questionId: question.id, answer: answered.answer, followUp }, passcode);
+    const r = await requestGrade({ questionId: question.id, answer: answered.answer, followUp });
     setBusy(false);
     if (r.ok) {
       setError(null);
