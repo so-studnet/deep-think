@@ -31,13 +31,23 @@ export type GradeRequest = { question: Question; answer: string; followUp?: Foll
 
 export const MAX_ANSWER_LENGTH = 1000;
 
-/** 採点の観点。要約は要点リスト、言い換えは「対象の文と同じ意味か」。 */
+/** 採点の観点。要約は要点リスト、言い換えは「その表現のこの場面での意味が伝わるか」。 */
 export function rubricPoints(q: Question): string[] {
   if (q.task.kind === "summary") return q.passage.keyPoints;
   if (q.task.kind === "paraphrase") {
-    return [`Keeps the same meaning as: "${q.task.target}"`, "Uses different wording, not a copy of the original"];
+    return [
+      `Conveys what "${q.task.target}" means in this context (not a word-for-word reading)`,
+      "Uses different wording, not a copy of the expression",
+    ];
   }
   return [];
+}
+
+/** 言い換える表現を含む本文の文（AI に文脈として渡す）。 */
+export function targetSentence(q: Question): string | null {
+  if (q.task.kind !== "paraphrase") return null;
+  const target = q.task.target;
+  return q.passage.lines.find((l) => l.text.includes(target))?.text ?? null;
 }
 
 export type ChatMessage = { role: "system" | "user"; content: string };
@@ -72,7 +82,7 @@ export function buildMessages(q: Question, answer: string, followUp?: FollowUp):
     q.task.kind === "summary"
       ? "Summarize the passage in 1-2 sentences."
       : q.task.kind === "paraphrase"
-        ? `Paraphrase this sentence from the passage: "${q.task.target}"`
+        ? `Rewrite the expression "${q.task.target}" in plain English so that its meaning in this context is clear. It is an idiom or figurative expression that cannot be understood word for word. It appears in: "${targetSentence(q)}"`
         : "";
   const src = q.passage.work
     ? `from the book "${q.passage.work.title}" by ${q.passage.work.author}${q.passage.work.year ? ` (${q.passage.work.year})` : ""}`

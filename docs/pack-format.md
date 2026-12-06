@@ -27,7 +27,7 @@
       { "speaker": "Ann", "text": "So here's the thing.", "t": 83.2 }
       // speaker は会話のときだけ。t は動画・音声の中でその文が始まる秒（あれば文ごとに聞き直せる）
     ],
-    "keyPoints": ["...", "..."]   // 英語。採点の観点（要約は 3〜4 個）
+    "keyPoints": ["...", "..."]   // 英語。内容の要点 3〜4 個（履歴・振り返り用）
   },
   "task": { /* 下の Task */ }
 }
@@ -49,8 +49,8 @@
 
 | kind | 項目 |
 |---|---|
-| `summary` | `modelAnswer` |
-| `paraphrase` | `target`（本文の文をそのまま）、`modelAnswer` |
+| `summary` | `modelAnswer`（今は作らない） |
+| `paraphrase` | `target`（直訳できない表現。本文の語句をそのまま）、`modelAnswer`（その場面での意味を表す言い換え） |
 | `choice` | `type`、`question`、`options`（2〜4 個、重複なし）、`answerIndex`、`explanation`（日本語） |
 
 `choice` の `type`：`gist`（要点）・`detail`（細部）・`intent`（意図）・`attitude`（態度・気持ち）・`implication`（言外の意味）・`vocab`（語の意味）・`next`（次のひと言）

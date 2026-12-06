@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { buildMessages, comprehensionScore, parseGrading, rubricPoints } from "./grading";
+import { buildMessages, comprehensionScore, parseGrading, rubricPoints, targetSentence } from "./grading";
 import type { Question } from "./types";
 
 const summaryQ: Question = {
@@ -17,9 +17,16 @@ const lang = { corrected: "A is late.", issues: [], natural: "A's running late."
 describe("rubricPoints", () => {
   it("要約は要点、言い換えは意味と言い換えの 2 観点", () => {
     expect(rubric).toEqual(["A is late", "A apologizes"]);
-    const p: Question = { ...summaryQ, task: { kind: "paraphrase", target: "I'm late.", modelAnswer: "x" } };
+    const p: Question = { ...summaryQ, task: { kind: "paraphrase", target: "late", modelAnswer: "x" } };
     expect(rubricPoints(p)).toHaveLength(2);
-    expect(rubricPoints(p)[0]).toContain("I'm late.");
+    expect(rubricPoints(p)[0]).toContain('"late"');
+  });
+  it("言い換えは表現と、それを含む文を AI に渡す", () => {
+    const p: Question = { ...summaryQ, task: { kind: "paraphrase", target: "late", modelAnswer: "x" } };
+    expect(targetSentence(p)).toBe("I'm late.");
+    expect(buildMessages(p, "x")[1].content).toContain('expression "late"');
+    expect(buildMessages(p, "x")[1].content).toContain('It appears in: "I\'m late."');
+    expect(targetSentence(summaryQ)).toBeNull();
   });
 });
 
