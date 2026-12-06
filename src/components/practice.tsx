@@ -360,7 +360,7 @@ function TextArea({
   const prompt =
     task.kind === "summary"
       ? "内容を英語 1〜2 文で要約してください。"
-      : "黄色の文を、意味を変えずに別の英語で言い換えてください。";
+      : "黄色の表現を、この場面での意味が伝わるように別の英語で言い換えてください（直訳ではなく）。";
 
   const submit = async () => {
     const answer = text.trim();

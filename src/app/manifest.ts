@@ -4,7 +4,7 @@ export default function manifest(): MetadataRoute.Manifest {
   return {
     name: "Deep Think",
     short_name: "Deep Think",
-    description: "短い英語を聞いて、要約・言い換え・選択問題を解く",
+    description: "短い英語を聞いて、選択問題と表現の言い換えを解く",
     start_url: "/",
     display: "standalone",
     lang: "ja",

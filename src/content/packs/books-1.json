@@ -130,7 +130,7 @@
       }
     },
     {
-      "id": "bk-earnest-03",
+      "id": "bk-earnest-03b",
       "passage": {
         "level": "C1",
         "genre": "dialogue",
@@ -179,8 +179,17 @@
         ]
       },
       "task": {
-        "kind": "summary",
-        "modelAnswer": "Jack says he's come to London to propose to Gwendolen, but Algernon calls that business, arguing that being in love is romantic while a proposal isn't, because once you're accepted the uncertainty, and the excitement, is gone."
+        "kind": "choice",
+        "type": "gist",
+        "question": "Why does Algernon say there is nothing romantic about a proposal?",
+        "options": [
+          "Once you are accepted, the thrill of not knowing is gone.",
+          "Most proposals are refused, which is never romantic.",
+          "Being in love is more like business than pleasure.",
+          "He has already decided never to get married."
+        ],
+        "answerIndex": 0,
+        "explanation": "「受け入れられたら、どきどきは終わり。ロマンスの本質は不確かさ」が理由。B は逆（One usually is [accepted] と言っている）。C は business の語を使った引っかけ（business と言ったのは上京の目的について）。D：結婚したら忘れるよう努める、と言っただけで、しないとは言っていない。"
       }
     },
     {
@@ -315,7 +324,7 @@
       }
     },
     {
-      "id": "bk-earnest-06",
+      "id": "bk-earnest-06b",
       "passage": {
         "level": "C1",
         "genre": "dialogue",
@@ -358,13 +367,76 @@
         ]
       },
       "task": {
-        "kind": "paraphrase",
-        "target": "Well, my name is Ernest in town and Jack in the country, and the cigarette case was given to me in the country.",
-        "modelAnswer": "In London I go by Ernest, but out in the countryside I'm Jack, and that's where someone gave me the cigarette case."
+        "kind": "choice",
+        "type": "implication",
+        "question": "What does Jack's last line reveal about him?",
+        "options": [
+          "He goes by two different names, depending on where he is.",
+          "His real name is Ernest, but people in the country call him Jack.",
+          "He found the cigarette case in the country, so it isn't really his.",
+          "Algernon has been using the wrong name on purpose."
+        ],
+        "answerIndex": 0,
+        "explanation": "「町ではアーネスト、田舎ではジャック」＝場所によって名前を使い分けている、という告白。B は本当の名前を取り違えた選択肢（最初に It isn't Ernest; it's Jack と言っている）。C は in the country の語を使った引っかけ。D：アルジャーノンはずっとアーネストだと思っていた。"
       }
     },
     {
-      "id": "bk-jeeves-01",
+      "id": "bk-earnest-07",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "The cigarette case",
+        "situation": "戯曲。アルジャーノンがジャックのシガレットケースの中の文字を読んだ",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
+          "start": 583.8,
+          "end": 639.0,
+          "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
+        },
+        "work": {
+          "title": "The Importance of Being Earnest",
+          "author": "Oscar Wilde",
+          "year": 1895,
+          "textUrl": "https://www.gutenberg.org/ebooks/844"
+        },
+        "lines": [
+          {
+            "text": "Of course it's mine. [Moving to him.] You have seen me with it a hundred times, and you have no right whatsoever to read what is written inside. It is a very ungentlemanly thing to read a private cigarette case.",
+            "speaker": "Jack",
+            "t": 583.8
+          },
+          {
+            "text": "Oh! it is absurd to have a hard and fast rule about what one should read and what one shouldn't. More than half of modern culture depends on what one shouldn't read.",
+            "speaker": "Algernon",
+            "t": 600.2
+          },
+          {
+            "text": "I am quite aware of the fact, and I don't propose to discuss modern culture. It isn't the sort of thing one should talk of in private. I simply want my cigarette case back.",
+            "speaker": "Jack",
+            "t": 611.6
+          },
+          {
+            "text": "Yes; but this isn't your cigarette case. This cigarette case is a present from some one of the name of Cecily, and you said you didn't know any one of that name.",
+            "speaker": "Algernon",
+            "t": 623.7
+          }
+        ],
+        "keyPoints": [
+          "Jack demands his cigarette case back and says reading the inscription is ungentlemanly",
+          "Algernon jokes that modern culture depends on reading what one shouldn't",
+          "Algernon says the case is a present from someone called Cecily",
+          "Jack had claimed he didn't know anyone called Cecily"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "a hard and fast rule",
+        "modelAnswer": "a strict rule with no exceptions"
+      }
+    },
+    {
+      "id": "bk-jeeves-01b",
       "passage": {
         "level": "B2",
         "genre": "narration",
@@ -417,8 +489,17 @@
         ]
       },
       "task": {
-        "kind": "summary",
-        "modelAnswer": "After seeing a friend in a smart check suit, the narrator ordered the same one, ignoring Jeeves's warning that it wouldn't suit him, and when he tried it on he looked awful, proving Jeeves right."
+        "kind": "choice",
+        "type": "gist",
+        "question": "Why did the narrator nearly faint when he saw himself in the mirror?",
+        "options": [
+          "The suit that looked great on Monty looked ridiculous on him.",
+          "The tailors had made his suit from the wrong cloth.",
+          "Jeeves had secretly changed the suit before it arrived.",
+          "He looked exactly like Monty Byng in it."
+        ],
+        "answerIndex": 0,
+        "explanation": "同じ生地なのにモンティは素敵で、自分は芸人と安っぽい競馬の予想屋の中間に見えた。B は absolutely the same stuff（まったく同じ生地）の逆。C は本文にない。D：モンティのように見えなかったのが問題。"
       }
     },
     {
@@ -481,11 +562,11 @@
           "\"Then allow me to buy you a new shirt, sir.\""
         ],
         "answerIndex": 0,
-        "explanation": "ジーヴスは何でも知っている人物として描かれており、この馬は勝たせるつもりがない（八百長で2着狙い）と見抜いている。put my shirt on him は「有り金を全部賭ける」という慣用句で、D はそれを文字通りに取った引っかけ。B は直前に断った態度と合わない。"
+        "explanation": "ジーヴスは何でも知っている人物として描かれており、この馬は勝たせるつもりがない（八百長で2着狙い）と見抜いている。D は shirt を文字どおりに取った引っかけ。B は直前に断った態度と合わない。"
       }
     },
     {
-      "id": "bk-jeeves-03",
+      "id": "bk-jeeves-03b",
       "passage": {
         "level": "C1",
         "genre": "narration",
@@ -531,20 +612,20 @@
       },
       "task": {
         "kind": "choice",
-        "type": "vocab",
-        "question": "What does the narrator mean by \"the old bean would appear to have been constructed more for ornament than for use\"?",
+        "type": "gist",
+        "question": "What does the narrator decide after the race?",
         "options": [
-          "He admits, half-jokingly, that he isn't very clever.",
-          "He thinks he is good-looking but tired after the race.",
-          "He is talking about an expensive old hat he likes to wear.",
-          "He is proud that he can advise anyone about anything."
+          "From now on, he will let Jeeves do the thinking for him.",
+          "He will stop betting on horses altogether.",
+          "He will share his winnings with Jeeves.",
+          "He will find out how Jeeves knew about the race."
         ],
         "answerIndex": 0,
-        "explanation": "old bean は「頭」のくだけた言い方。頭は「使うためより飾りのために作られたらしい」＝自分は頭が良くない、と冗談めかして認めている。D は後半の I'm game to advise any one about anything を使った引っかけ（それはジーヴスに相談できればの話）。"
+        "explanation": "consider yourself the brains of the establishment＝これからはお前がこの家の頭脳だ、という宣言。B・D は本文にない。C：馬は負けたので賞金はない（Wonderchild は最後に抜かれた）。"
       }
     },
     {
-      "id": "bk-jeeves-04",
+      "id": "bk-jeeves-04b",
       "passage": {
         "level": "B2",
         "genre": "narration",
@@ -584,9 +665,17 @@
         ]
       },
       "task": {
-        "kind": "paraphrase",
-        "target": "You see, the catch about portrait-painting, I've looked into the thing a bit, is that you can't start painting portraits till people come along and ask you to, and they won't come and ask you to until you've painted a lot first.",
-        "modelAnswer": "The problem with being a portrait painter is that nobody will hire you until you've already done lots of portraits, but you can't do any until somebody hires you."
+        "kind": "choice",
+        "type": "gist",
+        "question": "What is Corky's problem as a portrait painter?",
+        "options": [
+          "Nobody will hire him without experience, and he can't get experience without being hired.",
+          "He has painted many portraits, but nobody likes them.",
+          "He is ill, so he has to sit wrapped in a blanket.",
+          "People keep asking him to paint, but he refuses."
+        ],
+        "answerIndex": 0,
+        "explanation": "肖像画は頼まれないと描けないが、たくさん描いた実績がないと頼まれない、という堂々めぐり。B は hadn't painted any portraits の逆。C は blanket over his shoulders（試合に出られずベンチで待つ控え選手のたとえ）を文字どおりに取った引っかけ。"
       }
     },
     {
@@ -646,11 +735,228 @@
           "He thinks it is a soft snap compared with being an artist."
         ],
         "answerIndex": 0,
-        "explanation": "何をするのか知らないのに「本能的にひどいものだと分かる」と言っている＝中身も知らずに嫌がっている、という可笑しさ。B は叔父側の spiritual importance、D は冒頭の soft snap（金持ちの叔父がいると楽、という世間の見方）を使った引っかけ。"
+        "explanation": "何をするのか知らないのに「本能的にひどいものだと分かる」と言っている＝中身も知らずに嫌がっている、という可笑しさ。B は叔父側の spiritual importance、D は冒頭の soft snap を使った引っかけ（冒頭は世間の見方で、コーキーの考えではない）。"
       }
     },
     {
-      "id": "bk-gatsby-01",
+      "id": "bk-jeeves-06",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "The check suit",
+        "situation": "短編小説。語り手バーティーと執事ジーヴスの話",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 79.1,
+          "end": 141.5,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "As an instance of what I mean, I remember meeting Monty Byng in Bond Street one morning, looking the last word in a grey check suit, and I felt I should never be happy till I had one like it. I dug the address of the tailors out of him, and had them working on the thing inside the hour.",
+            "t": 79.1
+          },
+          {
+            "text": "\"Jeeves,\" I said that evening. \"I'm getting a check suit like that one of Mr. Byng's.\"",
+            "t": 99.3
+          },
+          {
+            "text": "\"Injudicious, sir,\" he said firmly. \"It will not become you.\"",
+            "t": 107.4
+          },
+          {
+            "text": "\"What absolute rot! It's the soundest thing I've struck for years.\"",
+            "t": 112.0
+          },
+          {
+            "text": "\"Unsuitable for you, sir.\"",
+            "t": 118.3
+          },
+          {
+            "text": "Well, the long and the short of it was that the confounded thing came home, and I put it on, and when I caught sight of myself in the glass I nearly swooned. Jeeves was perfectly right. I looked a cross between a music-hall comedian and a cheap bookie. Yet Monty had looked fine in absolutely the same stuff.",
+            "t": 121.2
+          }
+        ],
+        "keyPoints": [
+          "The narrator saw a friend's stylish check suit and ordered one just like it",
+          "Jeeves firmly said it would not suit him",
+          "The narrator ignored the advice",
+          "When the suit arrived it looked terrible on him, so Jeeves had been right"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "looking the last word in a grey check suit",
+        "modelAnswer": "looking extremely stylish and fashionable in a grey check suit"
+      }
+    },
+    {
+      "id": "bk-jeeves-07",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "A tip on a horse race",
+        "situation": "短編小説。語り手が競馬の情報をジーヴスに教える",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 156.5,
+          "end": 187.0,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "There was the matter of that tip on the \"Lincolnshire.\" I forget now how I got it, but it had the aspect of being the real, red-hot tabasco.",
+            "t": 156.5
+          },
+          {
+            "text": "\"Jeeves,\" I said, for I'm fond of the man, and like to do him a good turn when I can, \"if you want to make a bit of money have something on Wonderchild for the 'Lincolnshire.'\"",
+            "t": 166.9
+          },
+          {
+            "text": "He shook his head.",
+            "t": 178.0
+          },
+          {
+            "text": "\"I'd rather not, sir.\"",
+            "t": 179.7
+          },
+          {
+            "text": "\"But it's the straight goods. I'm going to put my shirt on him.\"",
+            "t": 181.9
+          }
+        ],
+        "keyPoints": [
+          "The narrator got a tip about a horse race",
+          "He tells Jeeves to bet on a horse called Wonderchild",
+          "Jeeves refuses",
+          "The narrator insists and plans to bet a lot of money"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "put my shirt on him",
+        "modelAnswer": "bet all the money I have on him"
+      }
+    },
+    {
+      "id": "bk-jeeves-08",
+      "passage": {
+        "level": "C1",
+        "genre": "narration",
+        "title": "The brains of the establishment",
+        "situation": "短編小説。賭けの結果のあと",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 195.8,
+          "end": 245.7,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "Perfect piffle, I thought, of course. How the deuce could Jeeves know anything about it? Still, you know what happened. Wonderchild led till he was breathing on the wire, and then Banana Fritter came along and nosed him out. I went straight home and rang for Jeeves.",
+            "t": 195.8
+          },
+          {
+            "text": "\"After this,\" I said, \"not another step for me without your advice. From now on consider yourself the brains of the establishment.\"",
+            "t": 213.9
+          },
+          {
+            "text": "\"Very good, sir. I shall endeavour to give satisfaction.\"",
+            "t": 223.3
+          },
+          {
+            "text": "And he has, by Jove! I'm a bit short on brain myself; the old bean would appear to have been constructed more for ornament than for use, don't you know; but give me five minutes to talk the thing over with Jeeves, and I'm game to advise any one about anything.",
+            "t": 228.5
+          }
+        ],
+        "keyPoints": [
+          "The narrator didn't believe Jeeves, but Wonderchild lost at the very end",
+          "He tells Jeeves he will now follow his advice in everything",
+          "He admits he is not very clever himself",
+          "With Jeeves's help he feels ready to advise anyone"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "the old bean would appear to have been constructed more for ornament than for use",
+        "modelAnswer": "my head seems to be more for show than for thinking, so I'm not very clever"
+      }
+    },
+    {
+      "id": "bk-jeeves-09",
+      "passage": {
+        "level": "C1",
+        "genre": "narration",
+        "title": "The rich uncle",
+        "situation": "短編小説。コーキーと金持ちの叔父の関係",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
+          "start": 391.6,
+          "end": 453.4,
+          "credit": "LibriVox (read by Mark Nelson)"
+        },
+        "work": {
+          "title": "My Man Jeeves (\"Leave It to Jeeves\")",
+          "author": "P. G. Wodehouse",
+          "year": 1919,
+          "textUrl": "https://www.gutenberg.org/ebooks/8164"
+        },
+        "lines": [
+          {
+            "text": "Now, a great many fellows think that having a rich uncle is a pretty soft snap: but, according to Corky, such is not the case. Corky's uncle was a robust sort of cove, who looked like living for ever. He was fifty-one, and it seemed as if he might go to par. It was not this, however, that distressed poor old Corky, for he was not bigoted and had no objection to the man going on living. What Corky kicked at was the way the above Worple used to harry him.",
+            "t": 391.6
+          },
+          {
+            "text": "Corky's uncle, you see, didn't want him to be an artist. He didn't think he had any talent in that direction. He was always urging him to chuck Art and go into the jute business and start at the bottom and work his way up.",
+            "t": 423.5
+          },
+          {
+            "text": "Jute had apparently become a sort of obsession with him. He seemed to attach almost a spiritual importance to it.",
+            "t": 437.9
+          },
+          {
+            "text": "And what Corky said was that, while he didn't know what they did at the bottom of the jute business, instinct told him that it was something too beastly for words.",
+            "t": 444.4
+          }
+        ],
+        "keyPoints": [
+          "People think a rich uncle makes life easy, but Corky disagrees",
+          "His problem is not that his uncle is healthy but that the uncle keeps pressuring him",
+          "His uncle doesn't think he has talent and wants him to quit art",
+          "The uncle wants him to join the jute business and start at the bottom",
+          "Corky dreads the idea without even knowing what the work is"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "a pretty soft snap",
+        "modelAnswer": "a really easy, comfortable situation"
+      }
+    },
+    {
+      "id": "bk-gatsby-01b",
       "passage": {
         "level": "C2",
         "genre": "narration",
@@ -691,9 +997,17 @@
         ]
       },
       "task": {
-        "kind": "paraphrase",
-        "target": "just remember that all the people in this world haven't had the advantages that you've had.",
-        "modelAnswer": "keep in mind that not everyone has been as lucky or privileged as you."
+        "kind": "choice",
+        "type": "gist",
+        "question": "What habit did his father's advice give the narrator?",
+        "options": [
+          "He holds back from judging people.",
+          "He criticizes people who had fewer advantages.",
+          "He talks openly about his feelings with his father.",
+          "He stays away from boring people."
+        ],
+        "answerIndex": 0,
+        "explanation": "I'm inclined to reserve all judgements＝人を判断するのを控えるようになった。B は助言の逆。C は communicative の語を使った引っかけ（in a reserved way＝多くを語らずに通じ合う）。D は最後の一文の内容と逆。"
       }
     },
     {
@@ -753,6 +1067,53 @@
         ],
         "answerIndex": 0,
         "explanation": "ギャツビーは「自分が心から軽蔑するものすべてを体現していた」のに、彼だけは例外で「何か素晴らしいもの」があったと言う、相反する気持ち。B は scorn だけを拾った半分正解、D は East から戻って嫌気がさした、という部分（ギャツビー以外への反応）の取り違え。"
+      }
+    },
+    {
+      "id": "bk-gatsby-03",
+      "passage": {
+        "level": "C2",
+        "genre": "narration",
+        "title": "My father's advice",
+        "situation": "長編小説の書き出し。語り手ニックの回想",
+        "source": {
+          "kind": "audio",
+          "url": "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_01_fitzgerald_64kb.mp3",
+          "start": 19.9,
+          "end": 59.1,
+          "credit": "LibriVox (read by Kara Shallenberg)"
+        },
+        "work": {
+          "title": "The Great Gatsby",
+          "author": "F. Scott Fitzgerald",
+          "year": 1925,
+          "textUrl": "https://www.gutenberg.org/ebooks/64317"
+        },
+        "lines": [
+          {
+            "text": "In my younger and more vulnerable years my father gave me some advice that I've been turning over in my mind ever since.",
+            "t": 19.9
+          },
+          {
+            "text": "\"Whenever you feel like criticizing anyone,\" he told me, \"just remember that all the people in this world haven't had the advantages that you've had.\"",
+            "t": 27.8
+          },
+          {
+            "text": "He didn't say any more, but we've always been unusually communicative in a reserved way, and I understood that he meant a great deal more than that. In consequence, I'm inclined to reserve all judgements, a habit that has opened up many curious natures to me and also made me the victim of not a few veteran bores.",
+            "t": 36.0
+          }
+        ],
+        "keyPoints": [
+          "The narrator's father gave him advice he still thinks about",
+          "Before criticizing others, remember they haven't had the same advantages",
+          "As a result he avoids judging people",
+          "This habit draws interesting people to him, but also boring ones"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "made me the victim of not a few veteran bores",
+        "modelAnswer": "meant I got stuck listening to quite a lot of very boring people"
       }
     }
   ]

@@ -39,7 +39,7 @@ export type ChoiceType = (typeof CHOICE_TYPES)[number];
 export type SummaryTask = { kind: "summary"; modelAnswer: string };
 export type ParaphraseTask = {
   kind: "paraphrase";
-  /** 言い換える文。本文中の文をそのまま入れる。 */
+  /** 言い換える表現（直訳できない慣用句・ことわざ・比喩など）。本文中の語句をそのまま入れる。 */
   target: string;
   modelAnswer: string;
 };
