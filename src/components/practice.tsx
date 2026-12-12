@@ -5,6 +5,7 @@ import { useRef, useState } from "react";
 import { nudge } from "@/lib/domain/clip";
 import type { FollowUp, Grading } from "@/lib/domain/grading";
 import { poolFor, resolveLevel } from "@/lib/domain/level";
+import { lineParts } from "@/lib/domain/line-parts";
 import { pickNext } from "@/lib/domain/queue";
 import { shuffledOrder } from "@/lib/domain/shuffle";
 import { todayStats } from "@/lib/domain/stats";
@@ -121,8 +122,8 @@ export function Practice() {
         <div className="flex items-center gap-2 text-xs">
           <span className="rounded-full bg-zinc-100 px-2 py-0.5 dark:bg-zinc-800">{passage.level}</span>
           <span className="rounded-full bg-indigo-100 px-2 py-0.5 dark:bg-indigo-950">{labelOf(current)}</span>
-          <span className="truncate">{passage.situation}</span>
         </div>
+        <p className="text-sm leading-relaxed">{passage.situation}</p>
 
         <Transcript
           question={current}
@@ -266,25 +267,14 @@ export function Transcript({
             </button>
           )}
           {l.speaker && <span className="font-semibold">{l.speaker}: </span>}
-          {task.kind === "paraphrase" && l.text.includes(task.target) ? (
-            <Highlight text={l.text} target={task.target} />
-          ) : (
-            l.text
-          )}
+          {lineParts(l.text, task.kind === "paraphrase" ? task.target : undefined).map((part, j) => {
+            const cls = `${part.direction ? "text-zinc-500 italic dark:text-zinc-400" : ""} ${part.target ? "rounded bg-amber-200 px-0.5 text-inherit dark:bg-amber-800" : ""}`.trim();
+            if (part.target) return <mark key={j} className={cls}>{part.text}</mark>;
+            return cls ? <span key={j} className={cls}>{part.text}</span> : part.text;
+          })}
         </p>
       ))}
     </div>
-  );
-}
-
-function Highlight({ text, target }: { text: string; target: string }) {
-  const i = text.indexOf(target);
-  return (
-    <>
-      {text.slice(0, i)}
-      <mark className="rounded bg-amber-200 px-0.5 text-inherit dark:bg-amber-800">{target}</mark>
-      {text.slice(i + target.length)}
-    </>
   );
 }
 

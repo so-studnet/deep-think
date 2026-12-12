@@ -1,0 +1,998 @@
+{
+  "version": 1,
+  "id": "books-2",
+  "title": "本 2：サキ・ショー・ジェローム",
+  "questions": [
+    {
+      "id": "bk-saki-01",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "A visitor who knows nobody",
+        "situation": "短編小説。神経の療養で田舎に来たフラムトンが、紹介状を持って初めての家を訪ねる。応対したのはその家の 15 歳の姪",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "The Open Window (in Beasts and Super-Beasts)",
+          "author": "Saki (H. H. Munro)",
+          "year": 1914,
+          "textUrl": "https://www.gutenberg.org/ebooks/269"
+        },
+        "lines": [
+          {
+            "text": "\"Do you know many of the people round here?\" asked the niece, when she judged that they had had sufficient silent communion."
+          },
+          {
+            "text": "\"Hardly a soul,\" said Framton. \"My sister was staying here, at the rectory, you know, some four years ago, and she gave me letters of introduction to some of the people here.\""
+          },
+          {
+            "text": "He made the last statement in a tone of distinct regret."
+          },
+          {
+            "text": "\"Then you know practically nothing about my aunt?\" pursued the self-possessed young lady."
+          },
+          {
+            "text": "\"Only her name and address,\" admitted the caller. He was wondering whether Mrs. Sappleton was in the married or widowed state."
+          }
+        ],
+        "keyPoints": [
+          "The niece asks whether Framton knows people in the area",
+          "He knows almost nobody; his sister gave him introductions",
+          "The niece checks that he knows nothing about her aunt"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "intent",
+        "question": "What is the niece really finding out with her questions?",
+        "options": [
+          "Whether Framton knows anything at all about her aunt's life.",
+          "Whether Framton's sister is still staying at the rectory.",
+          "Whether Framton would like to meet more people nearby.",
+          "Whether her aunt is married or a widow."
+        ],
+        "answerIndex": 0,
+        "explanation": "「この辺りに知り合いは？」「では叔母のことは何も知らないのね？」と、相手が叔母について何も知らないことを確かめている（このあと作り話をするための下調べ）。B は rectory の語を使った引っかけ（姉は 4 年前に滞在していただけ）。D は既婚か未亡人かを考えているのはフラムトンのほう。"
+      }
+    },
+    {
+      "id": "bk-saki-02",
+      "passage": {
+        "level": "B2",
+        "genre": "monologue",
+        "title": "Why the window is open",
+        "situation": "短編小説。神経の療養で田舎に来たフラムトンが、紹介状を持って初めての家を訪ねる。応対したのはその家の 15 歳の姪。姪が、10 月なのに大きな窓が開いている理由を話す",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "The Open Window (in Beasts and Super-Beasts)",
+          "author": "Saki (H. H. Munro)",
+          "year": 1914,
+          "textUrl": "https://www.gutenberg.org/ebooks/269"
+        },
+        "lines": [
+          {
+            "text": "\"Out through that window, three years ago to a day, her husband and her two young brothers went off for their day's shooting. They never came back. In crossing the moor to their favourite snipe-shooting ground they were all three engulfed in a treacherous piece of bog. It had been that dreadful wet summer, you know, and places that were safe in other years gave way suddenly without warning. Their bodies were never recovered. That was the dreadful part of it.\" Here the child's voice lost its self-possessed note and became falteringly human. \"Poor aunt always thinks that they will come back some day, they and the little brown spaniel that was lost with them, and walk in at that window just as they used to do. That is why the window is kept open every evening till it is quite dusk.\""
+          }
+        ],
+        "keyPoints": [
+          "Three years ago the aunt's husband and brothers went shooting through that window",
+          "They drowned in a bog and were never found",
+          "The aunt believes they will come back, so the window is left open until dark"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "detail",
+        "question": "According to the niece, why is the window left open?",
+        "options": [
+          "Her aunt still hopes the men who died will walk back in.",
+          "The men are expected home from shooting this evening.",
+          "It is unusually warm for an October afternoon.",
+          "The family dog ran away through it and might return."
+        ],
+        "answerIndex": 0,
+        "explanation": "叔母は、沼で死んだ夫と弟たちがいつか戻ってくると信じているから（と姪は話す）。B は叔母が後で言うことで、姪の話では 3 人は死んでいる。C はフラムトンの感想（この段落にはない）。D：犬は男たちと一緒にいなくなったのであって、犬のために開けているのではない。"
+      }
+    },
+    {
+      "id": "bk-saki-03",
+      "passage": {
+        "level": "B2",
+        "genre": "monologue",
+        "title": "Why the window is open",
+        "situation": "短編小説。神経の療養で田舎に来たフラムトンが、紹介状を持って初めての家を訪ねる。応対したのはその家の 15 歳の姪。姪が、10 月なのに大きな窓が開いている理由を話す",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "The Open Window (in Beasts and Super-Beasts)",
+          "author": "Saki (H. H. Munro)",
+          "year": 1914,
+          "textUrl": "https://www.gutenberg.org/ebooks/269"
+        },
+        "lines": [
+          {
+            "text": "\"Out through that window, three years ago to a day, her husband and her two young brothers went off for their day's shooting. They never came back. In crossing the moor to their favourite snipe-shooting ground they were all three engulfed in a treacherous piece of bog. It had been that dreadful wet summer, you know, and places that were safe in other years gave way suddenly without warning. Their bodies were never recovered. That was the dreadful part of it.\" Here the child's voice lost its self-possessed note and became falteringly human. \"Poor aunt always thinks that they will come back some day, they and the little brown spaniel that was lost with them, and walk in at that window just as they used to do. That is why the window is kept open every evening till it is quite dusk.\""
+          }
+        ],
+        "keyPoints": [
+          "Three years ago the aunt's husband and brothers went shooting through that window",
+          "They drowned in a bog and were never found",
+          "The aunt believes they will come back, so the window is left open until dark"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "three years ago to a day",
+        "modelAnswer": "exactly three years ago today"
+      }
+    },
+    {
+      "id": "bk-saki-04",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "The aunt's cheerful chat",
+        "situation": "短編小説。神経の療養で田舎に来たフラムトンが、紹介状を持って初めての家を訪ねる。応対したのはその家の 15 歳の姪。姪から叔母の悲劇（夫と弟たちが 3 年前に沼で死んだ）を聞いた直後、叔母が部屋に入ってくる",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "The Open Window (in Beasts and Super-Beasts)",
+          "author": "Saki (H. H. Munro)",
+          "year": 1914,
+          "textUrl": "https://www.gutenberg.org/ebooks/269"
+        },
+        "lines": [
+          {
+            "text": "\"I hope you don't mind the open window,\" said Mrs. Sappleton briskly; \"my husband and brothers will be home directly from shooting, and they always come in this way. They've been out for snipe in the marshes to-day, so they'll make a fine mess over my poor carpets. So like you men-folk, isn't it?\""
+          },
+          {
+            "text": "She rattled on cheerfully about the shooting and the scarcity of birds, and the prospects for duck in the winter. To Framton it was all purely horrible."
+          }
+        ],
+        "keyPoints": [
+          "The aunt says her husband and brothers will soon be home from shooting",
+          "She chats cheerfully about shooting and birds",
+          "Framton finds it horrible to listen to"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "Why does Framton find the aunt's cheerful talk so horrible?",
+        "options": [
+          "He thinks she is happily waiting for men who are dead.",
+          "He hates the sport of shooting birds.",
+          "He is worried about the mess on her carpets.",
+          "He suspects she is lying to him about her husband."
+        ],
+        "answerIndex": 0,
+        "explanation": "姪の話を信じているフラムトンには、叔母が死んだ人の帰りを楽しげに待っているように聞こえる。B・C は本文の shooting・carpets を使った引っかけ。D：彼は叔母が嘘をついているとは思っていない（嘘をついているのは実は姪）。"
+      }
+    },
+    {
+      "id": "bk-saki-05",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "Romance at short notice",
+        "situation": "短編小説の結末。姪の話では死んだはずの叔母の夫と弟たちが本当に帰ってきて、客のフラムトンは真っ青になって逃げ出した",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "The Open Window (in Beasts and Super-Beasts)",
+          "author": "Saki (H. H. Munro)",
+          "year": 1914,
+          "textUrl": "https://www.gutenberg.org/ebooks/269"
+        },
+        "lines": [
+          {
+            "text": "\"A most extraordinary man, a Mr. Nuttel,\" said Mrs. Sappleton; \"could only talk about his illnesses, and dashed off without a word of good-bye or apology when you arrived. One would think he had seen a ghost.\""
+          },
+          {
+            "text": "\"I expect it was the spaniel,\" said the niece calmly; \"he told me he had a horror of dogs. He was once hunted into a cemetery somewhere on the banks of the Ganges by a pack of pariah dogs, and had to spend the night in a newly dug grave with the creatures snarling and grinning and foaming just above him. Enough to make anyone lose their nerve.\""
+          },
+          {
+            "text": "Romance at short notice was her speciality."
+          }
+        ],
+        "keyPoints": [
+          "The husband and brothers really came home, and Framton ran away",
+          "The aunt thinks he was a strange man",
+          "The niece calmly invents a story about his fear of dogs",
+          "She is good at making up stories on the spot"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "What does the last sentence tell us about the niece?",
+        "options": [
+          "She is good at inventing dramatic stories on the spot.",
+          "She often falls in love with visitors.",
+          "She was telling the truth about Framton and the dogs.",
+          "She had been planning the trick for weeks."
+        ],
+        "answerIndex": 0,
+        "explanation": "romance はここでは「恋愛」ではなく「作り話・空想の物語」。at short notice は「急に・即座に」。窓の悲劇も犬の話も、その場で作った話だったと分かる。B は romance の取り違え。D は at short notice の逆。"
+      }
+    },
+    {
+      "id": "bk-saki-06",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "Romance at short notice",
+        "situation": "短編小説の結末。姪の話では死んだはずの叔母の夫と弟たちが本当に帰ってきて、客のフラムトンは真っ青になって逃げ出した",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "The Open Window (in Beasts and Super-Beasts)",
+          "author": "Saki (H. H. Munro)",
+          "year": 1914,
+          "textUrl": "https://www.gutenberg.org/ebooks/269"
+        },
+        "lines": [
+          {
+            "text": "\"A most extraordinary man, a Mr. Nuttel,\" said Mrs. Sappleton; \"could only talk about his illnesses, and dashed off without a word of good-bye or apology when you arrived. One would think he had seen a ghost.\""
+          },
+          {
+            "text": "\"I expect it was the spaniel,\" said the niece calmly; \"he told me he had a horror of dogs. He was once hunted into a cemetery somewhere on the banks of the Ganges by a pack of pariah dogs, and had to spend the night in a newly dug grave with the creatures snarling and grinning and foaming just above him. Enough to make anyone lose their nerve.\""
+          },
+          {
+            "text": "Romance at short notice was her speciality."
+          }
+        ],
+        "keyPoints": [
+          "The husband and brothers really came home, and Framton ran away",
+          "The aunt thinks he was a strange man",
+          "The niece calmly invents a story about his fear of dogs",
+          "She is good at making up stories on the spot"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "Romance at short notice was her speciality.",
+        "modelAnswer": "She was especially good at making up exciting stories instantly, with no time to prepare."
+      }
+    },
+    {
+      "id": "bk-shaw-01",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Small talk about the weather",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "[at last, conversationally] Will it rain, do you think?",
+            "speaker": "Mrs. Higgins"
+          },
+          {
+            "text": "The shallow depression in the west of these islands is likely to move slowly in an easterly direction. There are no indications of any great change in the barometrical situation.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Ha! ha! how awfully funny!",
+            "speaker": "Freddy"
+          },
+          {
+            "text": "What is wrong with that, young man? I bet I got it right.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Killing!",
+            "speaker": "Freddy"
+          }
+        ],
+        "keyPoints": [
+          "Mrs. Higgins makes small talk about rain",
+          "Liza answers like a formal weather forecast",
+          "Freddy finds it very funny, and Liza doesn't see why"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "Why does Freddy find Liza's answer so funny?",
+        "options": [
+          "She answers a casual question as if reading out an official weather report.",
+          "She predicts rain on a day that is obviously sunny.",
+          "She gets the facts about the weather completely wrong.",
+          "She is making fun of Mrs. Higgins on purpose."
+        ],
+        "answerIndex": 0,
+        "explanation": "「雨が降るかしら」という世間話に、気象情報のような硬い言い回しで答えたのがおかしい（覚えた文をそのまま言っている）。C は I bet I got it right に引っかけたもの（中身が正しいかは問題ではない）。D：イライザは本気で答えている。"
+      }
+    },
+    {
+      "id": "bk-shaw-02",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "My aunt died of influenza",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま。天気の話から病気の話になる",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "[darkly] My aunt died of influenza: so they said.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[clicks her tongue sympathetically]!!!",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "[in the same tragic tone] But it's my belief they done the old woman in.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[puzzled] Done her in?",
+            "speaker": "Mrs. Higgins"
+          },
+          {
+            "text": "Y-e-e-e-es, Lord love you! Why should she die of influenza? She come through diphtheria right enough the year before. I saw her with my own eyes. Fairly blue with it, she was. They all thought she was dead; but my father he kept ladling gin down her throat til she came to so sudden that she bit the bowl off the spoon.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[startled] Dear me!",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "[piling up the indictment] What call would a woman with that strength in her have to die of influenza? What become of her new straw hat that should have come to me? Somebody pinched it; and what I say is, them as pinched it done her in.",
+            "speaker": "Liza"
+          }
+        ],
+        "keyPoints": [
+          "Liza says her aunt officially died of flu",
+          "She believes her aunt was murdered",
+          "Her aunt had survived a worse illness the year before",
+          "Her aunt's new hat went missing"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "detail",
+        "question": "Why does Liza believe her aunt was murdered?",
+        "options": [
+          "Her aunt had been strong enough to survive a worse illness, and her hat went missing.",
+          "Her father poured too much gin down her aunt's throat.",
+          "A doctor told the family she had not died of influenza.",
+          "Liza saw someone steal her aunt's straw hat."
+        ],
+        "answerIndex": 0,
+        "explanation": "前の年にジフテリアを乗り越えたほど丈夫だったのにインフルエンザで死ぬはずがない、そして形見の帽子がなくなった、の 2 点。B はジンの話に引っかけたもの（ジンは命を救った話）。D：Somebody pinched it と言うだけで、盗むのを見てはいない。"
+      }
+    },
+    {
+      "id": "bk-shaw-03",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "My aunt died of influenza",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま。天気の話から病気の話になる",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "[darkly] My aunt died of influenza: so they said.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[clicks her tongue sympathetically]!!!",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "[in the same tragic tone] But it's my belief they done the old woman in.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[puzzled] Done her in?",
+            "speaker": "Mrs. Higgins"
+          },
+          {
+            "text": "Y-e-e-e-es, Lord love you! Why should she die of influenza? She come through diphtheria right enough the year before. I saw her with my own eyes. Fairly blue with it, she was. They all thought she was dead; but my father he kept ladling gin down her throat til she came to so sudden that she bit the bowl off the spoon.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[startled] Dear me!",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "[piling up the indictment] What call would a woman with that strength in her have to die of influenza? What become of her new straw hat that should have come to me? Somebody pinched it; and what I say is, them as pinched it done her in.",
+            "speaker": "Liza"
+          }
+        ],
+        "keyPoints": [
+          "Liza says her aunt officially died of flu",
+          "She believes her aunt was murdered",
+          "Her aunt had survived a worse illness the year before",
+          "Her aunt's new hat went missing"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "them as pinched it done her in",
+        "modelAnswer": "the people who stole the hat killed her"
+      }
+    },
+    {
+      "id": "bk-shaw-04",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Gin was mother's milk",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま。イライザの父が、病気の叔母にジンを飲ませた話の続き",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "But it can't have been right for your father to pour spirits down her throat like that. It might have killed her.",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "Not her. Gin was mother's milk to her. Besides, he'd poured so much down his own throat that he knew the good of it.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Do you mean that he drank?",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "Drank! My word! Something chronic.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "How dreadful for you!",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "Not a bit. It never did him no harm what I could see. But then he did not keep it up regular. [Cheerfully] On the burst, as you might say, from time to time. And always more agreeable when he had a drop in.",
+            "speaker": "Liza"
+          }
+        ],
+        "keyPoints": [
+          "Mrs. Eynsford Hill thinks the gin could have killed the aunt",
+          "Liza says the aunt was used to gin",
+          "Liza's father drank heavily",
+          "Liza sees nothing bad in his drinking"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "attitude",
+        "question": "How does Liza feel about her father's drinking?",
+        "options": [
+          "She sees nothing wrong with it; she even thinks it improved him.",
+          "She agrees with Mrs. Eynsford Hill that it was dreadful.",
+          "She is ashamed of it and tries to change the subject.",
+          "She worries that it will kill him one day."
+        ],
+        "answerIndex": 0,
+        "explanation": "「ちっとも（ひどくない）」「害はなかった」「一杯入ると機嫌がいい」と、むしろ良いことのように話している。B は How dreadful の語を使った引っかけ（イライザは Not a bit と否定）。C：恥じるどころか楽しそうに話している。"
+      }
+    },
+    {
+      "id": "bk-shaw-05",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Gin was mother's milk",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま。イライザの父が、病気の叔母にジンを飲ませた話の続き",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "But it can't have been right for your father to pour spirits down her throat like that. It might have killed her.",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "Not her. Gin was mother's milk to her. Besides, he'd poured so much down his own throat that he knew the good of it.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Do you mean that he drank?",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "Drank! My word! Something chronic.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "How dreadful for you!",
+            "speaker": "Mrs. Eynsford Hill"
+          },
+          {
+            "text": "Not a bit. It never did him no harm what I could see. But then he did not keep it up regular. [Cheerfully] On the burst, as you might say, from time to time. And always more agreeable when he had a drop in.",
+            "speaker": "Liza"
+          }
+        ],
+        "keyPoints": [
+          "Mrs. Eynsford Hill thinks the gin could have killed the aunt",
+          "Liza says the aunt was used to gin",
+          "Liza's father drank heavily",
+          "Liza sees nothing bad in his drinking"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "Gin was mother's milk to her.",
+        "modelAnswer": "She was so used to gin that it was as natural and harmless to her as milk is to a baby."
+      }
+    },
+    {
+      "id": "bk-shaw-06",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Leaving the party",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま。下町の話をしすぎたイライザを、ヒギンズが帰らせようとする",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "Well, that's a mercy, anyhow. [Expansively] What I always say is—",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[rising and looking at his watch] Ahem!",
+            "speaker": "Higgins"
+          },
+          {
+            "text": "[looking round at him; taking the hint; and rising] Well: I must go. [They all rise. Freddy goes to the door]. So pleased to have met you. Good-bye. [She shakes hands with Mrs. Higgins].",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Good-bye.",
+            "speaker": "Mrs. Higgins"
+          },
+          {
+            "text": "Good-bye, Colonel Pickering.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Good-bye, Miss Doolittle. [They shake hands].",
+            "speaker": "Pickering"
+          },
+          {
+            "text": "[nodding to the others] Good-bye, all.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[opening the door for her] Are you walking across the Park, Miss Doolittle? If so—",
+            "speaker": "Freddy"
+          }
+        ],
+        "keyPoints": [
+          "Liza starts to talk more, but Higgins signals that it's time to go",
+          "She says polite good-byes to everyone",
+          "Freddy offers to walk with her across the park"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "next",
+        "question": "What does Liza say next?",
+        "options": [
+          "Walk! Not bloody likely. I am going in a taxi.",
+          "Thank you, Mr. Hill. I should be delighted to walk with you.",
+          "I'm afraid Colonel Pickering is taking me home.",
+          "If so, what, young man?"
+        ],
+        "answerIndex": 0,
+        "explanation": "上品なあいさつを完璧にこなした直後、下町言葉（bloody は当時ひどく下品な語）で「歩く？まさか。タクシーで帰るわ」と言い放つのが劇の有名な場面。B は上品に振る舞えている流れからの予想を狙った選択肢。D は直前の If so— を使った引っかけ。"
+      }
+    },
+    {
+      "id": "bk-shaw-07",
+      "passage": {
+        "level": "C1",
+        "genre": "dialogue",
+        "title": "Leaving the party",
+        "situation": "戯曲。花売り娘のイライザは、言語学者ヒギンズに上流の発音を仕込まれ、初めて上流夫人たちのお茶会に出ている。発音は完璧だが、話す中身は下町のまま。下町の話をしすぎたイライザを、ヒギンズが帰らせようとする",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Pygmalion",
+          "author": "George Bernard Shaw",
+          "year": 1913,
+          "textUrl": "https://www.gutenberg.org/ebooks/3825"
+        },
+        "lines": [
+          {
+            "text": "Well, that's a mercy, anyhow. [Expansively] What I always say is—",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[rising and looking at his watch] Ahem!",
+            "speaker": "Higgins"
+          },
+          {
+            "text": "[looking round at him; taking the hint; and rising] Well: I must go. [They all rise. Freddy goes to the door]. So pleased to have met you. Good-bye. [She shakes hands with Mrs. Higgins].",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Good-bye.",
+            "speaker": "Mrs. Higgins"
+          },
+          {
+            "text": "Good-bye, Colonel Pickering.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "Good-bye, Miss Doolittle. [They shake hands].",
+            "speaker": "Pickering"
+          },
+          {
+            "text": "[nodding to the others] Good-bye, all.",
+            "speaker": "Liza"
+          },
+          {
+            "text": "[opening the door for her] Are you walking across the Park, Miss Doolittle? If so—",
+            "speaker": "Freddy"
+          }
+        ],
+        "keyPoints": [
+          "Liza starts to talk more, but Higgins signals that it's time to go",
+          "She says polite good-byes to everyone",
+          "Freddy offers to walk with her across the park"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "taking the hint",
+        "modelAnswer": "understanding what Higgins was quietly signalling, that she should leave"
+      }
+    },
+    {
+      "id": "bk-jerome-01",
+      "passage": {
+        "level": "C1",
+        "genre": "narration",
+        "title": "Every disease but one",
+        "situation": "ユーモア小説。語り手は大英博物館の図書室で医学書を読み、自分はあらゆる病気にかかっていると思い込んでしまう",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "I plodded conscientiously through the twenty-six letters, and the only malady I could conclude I had not got was housemaid's knee."
+          },
+          {
+            "text": "I felt rather hurt about this at first; it seemed somehow to be a sort of slight. Why hadn't I got housemaid's knee? Why this invidious reservation? After a while, however, less grasping feelings prevailed. I reflected that I had every other known malady in the pharmacology, and I grew less selfish, and determined to do without housemaid's knee."
+          }
+        ],
+        "keyPoints": [
+          "He read about every disease from A to Z",
+          "He decided he had all of them except housemaid's knee",
+          "At first he felt offended not to have it",
+          "Then he decided not to be greedy, since he had everything else"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "attitude",
+        "question": "Why does the narrator feel \"hurt\"?",
+        "options": [
+          "He is absurdly disappointed not to have every single disease.",
+          "His knees ache after hours of reading in the library.",
+          "He is afraid housemaid's knee is the worst disease of all.",
+          "He is upset that the book called his case unimportant."
+        ],
+        "answerIndex": 0,
+        "explanation": "病気を一つ「もらえなかった」ことに傷つく、という大げさなユーモア。less grasping（欲張りでなくなる）、less selfish も、病気を欲しがっているかのような言い方。B は knee を文字どおりに取った引っかけ。C は逆（持っていない病気のこと）。"
+      }
+    },
+    {
+      "id": "bk-jerome-02",
+      "passage": {
+        "level": "C1",
+        "genre": "narration",
+        "title": "Every disease but one",
+        "situation": "ユーモア小説。語り手は大英博物館の図書室で医学書を読み、自分はあらゆる病気にかかっていると思い込んでしまう",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "I plodded conscientiously through the twenty-six letters, and the only malady I could conclude I had not got was housemaid's knee."
+          },
+          {
+            "text": "I felt rather hurt about this at first; it seemed somehow to be a sort of slight. Why hadn't I got housemaid's knee? Why this invidious reservation? After a while, however, less grasping feelings prevailed. I reflected that I had every other known malady in the pharmacology, and I grew less selfish, and determined to do without housemaid's knee."
+          }
+        ],
+        "keyPoints": [
+          "He read about every disease from A to Z",
+          "He decided he had all of them except housemaid's knee",
+          "At first he felt offended not to have it",
+          "Then he decided not to be greedy, since he had everything else"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "it seemed somehow to be a sort of slight",
+        "modelAnswer": "it felt a bit like an insult, as if I'd been deliberately left out"
+      }
+    },
+    {
+      "id": "bk-jerome-03",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "A hospital in myself",
+        "situation": "ユーモア小説。語り手は大英博物館の図書室で医学書を読み、自分はあらゆる病気にかかっていると思い込んでしまう。ほぼすべての病気にかかっていると結論したあと",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "I sat and pondered. I thought what an interesting case I must be from a medical point of view, what an acquisition I should be to a class! Students would have no need to \"walk the hospitals,\" if they had me. I was a hospital in myself. All they need do would be to walk round me, and, after that, take their diploma."
+          }
+        ],
+        "keyPoints": [
+          "He thinks he would be an interesting case for doctors",
+          "Medical students could learn everything just from him",
+          "He jokes that he is a whole hospital by himself"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "What does the narrator mean by \"I was a hospital in myself\"?",
+        "options": [
+          "He had so many diseases that students could study them all just by examining him.",
+          "He was so ill that he needed to stay in hospital.",
+          "He had decided to become a doctor himself.",
+          "He had read every book in the hospital library."
+        ],
+        "answerIndex": 0,
+        "explanation": "あらゆる病気を持っているので、自分一人が病院全体の患者の代わりになる、という冗談。だから学生は自分の周りを一周すれば卒業できる。B は hospital から思いつく引っかけ（深刻さはなく、むしろ自分を「教材」として得意がっている）。"
+      }
+    },
+    {
+      "id": "bk-jerome-04",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "A hospital in myself",
+        "situation": "ユーモア小説。語り手は大英博物館の図書室で医学書を読み、自分はあらゆる病気にかかっていると思い込んでしまう。ほぼすべての病気にかかっていると結論したあと",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "I sat and pondered. I thought what an interesting case I must be from a medical point of view, what an acquisition I should be to a class! Students would have no need to \"walk the hospitals,\" if they had me. I was a hospital in myself. All they need do would be to walk round me, and, after that, take their diploma."
+          }
+        ],
+        "keyPoints": [
+          "He thinks he would be an interesting case for doctors",
+          "Medical students could learn everything just from him",
+          "He jokes that he is a whole hospital by himself"
+        ]
+      },
+      "task": {
+        "kind": "paraphrase",
+        "target": "walk the hospitals",
+        "modelAnswer": "do their practical training by going round hospital wards and seeing patients"
+      }
+    },
+    {
+      "id": "bk-jerome-05",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "Leave that to me",
+        "situation": "ユーモア小説。語り手が、何でも自分でやると言い張るポジャーおじさんを思い出す。額縁屋から絵が届き、壁に掛けることになった",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "You never saw such a commotion up and down a house, in all your life, as when my Uncle Podger undertook to do a job. A picture would have come home from the frame-maker's, and be standing in the dining-room, waiting to be put up; and Aunt Podger would ask what was to be done with it, and Uncle Podger would say:"
+          },
+          {
+            "text": "\"Oh, you leave that to me. Don't you, any of you, worry yourselves about that. I'll do all that.\""
+          },
+          {
+            "text": "And then he would take off his coat, and begin. He would send the girl out for sixpen'orth of nails, and then one of the boys after her to tell her what size to get; and, from that, he would gradually work down, and start the whole house."
+          }
+        ],
+        "keyPoints": [
+          "Whenever Uncle Podger did a job, the whole house was in chaos",
+          "He insists he will hang the picture himself",
+          "Soon he has everyone in the house running errands for him"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "What does \"I'll do all that\" turn out to mean in practice?",
+        "options": [
+          "Everyone else in the house ends up working for him.",
+          "He hangs the picture quickly without anyone's help.",
+          "He lets Aunt Podger decide where the picture should go.",
+          "He sends the picture back to the frame-maker's."
+        ],
+        "answerIndex": 0,
+        "explanation": "「全部僕がやる」と言いながら、女中を釘を買いに行かせ、息子をその後を追わせ……と、最後は家じゅうを動かす（start the whole house）。B は言葉どおりに受け取った引っかけ。C：おばさんは「どうするの」と聞いただけ。D は frame-maker's の語を使った引っかけ。"
+      }
+    },
+    {
+      "id": "bk-jerome-06",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "Where's my coat?",
+        "situation": "ユーモア小説。語り手が、何でも自分でやると言い張るポジャーおじさんを思い出す。額縁屋から絵が届き、壁に掛けることになった。絵を落として指を切ったおじさんが、ハンカチを探す",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "He could not find his handkerchief, because it was in the pocket of the coat he had taken off, and he did not know where he had put the coat, and all the house had to leave off looking for his tools, and start looking for his coat; while he would dance round and hinder them."
+          },
+          {
+            "text": "\"Doesn't anybody in the whole house know where my coat is? I never came across such a set in all my life—upon my word I didn't. Six of you!—and you can't find a coat that I put down not five minutes ago! Well, of all the—\""
+          },
+          {
+            "text": "Then he'd get up, and find that he had been sitting on it, and would call out:"
+          },
+          {
+            "text": "\"Oh, you can give it up! I've found it myself now. Might just as well ask the cat to find anything as expect you people to find it.\""
+          }
+        ],
+        "keyPoints": [
+          "His handkerchief is in his coat, and nobody knows where the coat is",
+          "He blames the whole family for not finding it",
+          "He finds he has been sitting on it",
+          "He still says the family is useless"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "attitude",
+        "question": "What is funny about Uncle Podger's last remark?",
+        "options": [
+          "He insults his family for failing to find a coat he was sitting on himself.",
+          "The family cat is the one who finally finds the coat.",
+          "His family had hidden the coat so that he would stop working.",
+          "He apologizes to everyone, but nobody accepts it."
+        ],
+        "answerIndex": 0,
+        "explanation": "自分が座っていたコートを「自分で見つけた」と言い、家族は猫と同じで役に立たないとまで言う、反省ゼロの態度がおかしい。B は cat の語を使った引っかけ（猫は役立たずのたとえ）。D：謝ってはいない。"
+      }
+    },
+    {
+      "id": "bk-jerome-07",
+      "passage": {
+        "level": "B2",
+        "genre": "narration",
+        "title": "A week with her mother",
+        "situation": "ユーモア小説。語り手が、何でも自分でやると言い張るポジャーおじさんを思い出す。額縁屋から絵が届き、壁に掛けることになった。おじさんは最初のひと打ちで親指をつぶし、金づちを誰かの足に落とした",
+        "source": {
+          "kind": "text"
+        },
+        "work": {
+          "title": "Three Men in a Boat (To Say Nothing of the Dog)",
+          "author": "Jerome K. Jerome",
+          "year": 1889,
+          "textUrl": "https://www.gutenberg.org/ebooks/308"
+        },
+        "lines": [
+          {
+            "text": "Aunt Maria would mildly observe that, next time Uncle Podger was going to hammer a nail into the wall, she hoped he'd let her know in time, so that she could make arrangements to go and spend a week with her mother while it was being done."
+          },
+          {
+            "text": "\"Oh! you women, you make such a fuss over everything,\" Uncle Podger would reply, picking himself up. \"Why, I like doing a little job of this sort.\""
+          }
+        ],
+        "keyPoints": [
+          "Aunt Maria says she wants to be warned before his next job",
+          "She would go and stay with her mother while he works",
+          "Uncle Podger says women make a fuss and he enjoys such jobs"
+        ]
+      },
+      "task": {
+        "kind": "choice",
+        "type": "implication",
+        "question": "What is Aunt Maria really saying?",
+        "options": [
+          "His home repairs are so unbearable that she would rather leave the house.",
+          "She misses her mother and wants to visit her soon.",
+          "She would like to help him plan the next job better.",
+          "She wants him to warn the neighbours before he hammers."
+        ],
+        "answerIndex": 0,
+        "explanation": "mildly（穏やかに）言っているが、中身は「次にやるときは 1 週間実家に避難したい」という皮肉。B は文字どおりに受け取った引っかけ。D は let her know in time（前もって知らせて）の対象の取り違え。"
+      }
+    }
+  ]
+}
