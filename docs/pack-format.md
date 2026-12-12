@@ -20,7 +20,7 @@
     "level": "B2",                // B1 | B2 | C1 | C2
     "genre": "dialogue",          // dialogue | monologue | narration | voicemail | announcement
     "title": "Why cats run the internet",
-    "situation": "2 人の YouTuber の雑談",   // 日本語。聞く前に出す
+    "situation": "2 人の YouTuber の雑談",   // 日本語。本文の上に出す
     "source": { /* 下の Source */ },
     "work": { /* 本のときだけ。下の Work */ },
     "lines": [
@@ -39,7 +39,7 @@
 |---|---|---|
 | `youtube` | `videoId`（11 文字）、`start`、`end`（秒、小数可）、`channel`、`videoTitle` | 埋め込みプレーヤーで start〜end を再生。区間は 600 秒まで |
 | `audio` | `url`（https）、`start`、`end`、`credit` | 音声ファイル（LibriVox の mp3 など）の start〜end を再生。サーバーが Range に対応している必要がある（archive.org は対応） |
-| `text` | なし | 本文だけ。ブラウザの読み上げで再生する |
+| `text` | なし | 本文だけ（音声のない本など）。聞きたいときはブラウザの読み上げで再生する |
 
 ## Work（本のとき）
 

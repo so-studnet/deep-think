@@ -4,7 +4,7 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Deep Think",
-  description: "短い英語を聞いて、選択問題と表現の言い換えを解く",
+  description: "短めの英文を読んで、選択問題と表現の言い換えを解く",
   appleWebApp: { capable: true, title: "Deep Think", statusBarStyle: "default" },
 };
 

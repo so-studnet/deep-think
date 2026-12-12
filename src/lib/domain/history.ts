@@ -32,9 +32,3 @@ export function statsByKind(
     .map(([kind, list]) => ({ kind, count: list.length, average: list.reduce((x, y) => x + y, 0) / list.length }))
     .sort((a, b) => a.average - b.average);
 }
-
-/** 聞くだけで（本文を見ずに）解いた割合。 */
-export function listeningOnlyRate(attempts: readonly Attempt[]): number | null {
-  if (attempts.length === 0) return null;
-  return attempts.filter((a) => !a.transcriptShown).length / attempts.length;
-}

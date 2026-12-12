@@ -266,11 +266,11 @@
         "level": "C1",
         "genre": "dialogue",
         "title": "The cigarette case",
-        "situation": "戯曲。アルジャーノンがジャックのシガレットケースの中の文字を読んだ",
+        "situation": "戯曲。アルジャーノンがジャックのシガレットケースの中の文字を読んでしまい、ジャックは返せと言っている",
         "source": {
           "kind": "audio",
           "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
-          "start": 583.8,
+          "start": 600.2,
           "end": 639.0,
           "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
         },
@@ -281,11 +281,6 @@
           "textUrl": "https://www.gutenberg.org/ebooks/844"
         },
         "lines": [
-          {
-            "text": "Of course it's mine. [Moving to him.] You have seen me with it a hundred times, and you have no right whatsoever to read what is written inside. It is a very ungentlemanly thing to read a private cigarette case.",
-            "speaker": "Jack",
-            "t": 583.8
-          },
           {
             "text": "Oh! it is absurd to have a hard and fast rule about what one should read and what one shouldn't. More than half of modern culture depends on what one shouldn't read.",
             "speaker": "Algernon",
@@ -303,8 +298,8 @@
           }
         ],
         "keyPoints": [
-          "Jack demands his cigarette case back and says reading the inscription is ungentlemanly",
           "Algernon jokes that modern culture depends on reading what one shouldn't",
+          "Jack refuses to discuss it and just wants his cigarette case back",
           "Algernon says the case is a present from someone called Cecily",
           "Jack had claimed he didn't know anyone called Cecily"
         ]
@@ -386,11 +381,11 @@
         "level": "C1",
         "genre": "dialogue",
         "title": "The cigarette case",
-        "situation": "戯曲。アルジャーノンがジャックのシガレットケースの中の文字を読んだ",
+        "situation": "戯曲。アルジャーノンがジャックのシガレットケースの中の文字を読んでしまい、ジャックは返せと言っている",
         "source": {
           "kind": "audio",
           "url": "https://archive.org/download/being_earnest_librivox/Earnest_Act_1_64kb.mp3",
-          "start": 583.8,
+          "start": 600.2,
           "end": 639.0,
           "credit": "LibriVox dramatic reading (Gord Mackenzie, Kara Shallenberg, John Gonzalez et al.)"
         },
@@ -401,11 +396,6 @@
           "textUrl": "https://www.gutenberg.org/ebooks/844"
         },
         "lines": [
-          {
-            "text": "Of course it's mine. [Moving to him.] You have seen me with it a hundred times, and you have no right whatsoever to read what is written inside. It is a very ungentlemanly thing to read a private cigarette case.",
-            "speaker": "Jack",
-            "t": 583.8
-          },
           {
             "text": "Oh! it is absurd to have a hard and fast rule about what one should read and what one shouldn't. More than half of modern culture depends on what one shouldn't read.",
             "speaker": "Algernon",
@@ -423,8 +413,8 @@
           }
         ],
         "keyPoints": [
-          "Jack demands his cigarette case back and says reading the inscription is ungentlemanly",
           "Algernon jokes that modern culture depends on reading what one shouldn't",
+          "Jack refuses to discuss it and just wants his cigarette case back",
           "Algernon says the case is a present from someone called Cecily",
           "Jack had claimed he didn't know anyone called Cecily"
         ]
@@ -445,7 +435,7 @@
         "source": {
           "kind": "audio",
           "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
-          "start": 79.1,
+          "start": 81.0,
           "end": 141.5,
           "credit": "LibriVox (read by Mark Nelson)"
         },
@@ -457,8 +447,8 @@
         },
         "lines": [
           {
-            "text": "As an instance of what I mean, I remember meeting Monty Byng in Bond Street one morning, looking the last word in a grey check suit, and I felt I should never be happy till I had one like it. I dug the address of the tailors out of him, and had them working on the thing inside the hour.",
-            "t": 79.1
+            "text": "I remember meeting Monty Byng in Bond Street one morning, looking the last word in a grey check suit, and I felt I should never be happy till I had one like it. I dug the address of the tailors out of him, and had them working on the thing inside the hour.",
+            "t": 81.0
           },
           {
             "text": "\"Jeeves,\" I said that evening. \"I'm getting a check suit like that one of Mr. Byng's.\"",
@@ -688,7 +678,7 @@
         "source": {
           "kind": "audio",
           "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
-          "start": 391.6,
+          "start": 423.5,
           "end": 453.4,
           "credit": "LibriVox (read by Mark Nelson)"
         },
@@ -699,10 +689,6 @@
           "textUrl": "https://www.gutenberg.org/ebooks/8164"
         },
         "lines": [
-          {
-            "text": "Now, a great many fellows think that having a rich uncle is a pretty soft snap: but, according to Corky, such is not the case. Corky's uncle was a robust sort of cove, who looked like living for ever. He was fifty-one, and it seemed as if he might go to par. It was not this, however, that distressed poor old Corky, for he was not bigoted and had no objection to the man going on living. What Corky kicked at was the way the above Worple used to harry him.",
-            "t": 391.6
-          },
           {
             "text": "Corky's uncle, you see, didn't want him to be an artist. He didn't think he had any talent in that direction. He was always urging him to chuck Art and go into the jute business and start at the bottom and work his way up.",
             "t": 423.5
@@ -717,7 +703,6 @@
           }
         ],
         "keyPoints": [
-          "People think a rich uncle makes life easy, but Corky disagrees",
           "His problem is not that his uncle is healthy but that the uncle keeps pressuring him",
           "His uncle doesn't think he has talent and wants him to quit art",
           "The uncle wants him to join the jute business and start at the bottom",
@@ -732,10 +717,10 @@
           "He dreads it, even though he has no idea what the work involves.",
           "He is curious about it because his uncle treats it as almost spiritual.",
           "He would accept it if his uncle gave him a bigger allowance.",
-          "He thinks it is a soft snap compared with being an artist."
+          "He agrees that jute matters almost spiritually."
         ],
         "answerIndex": 0,
-        "explanation": "何をするのか知らないのに「本能的にひどいものだと分かる」と言っている＝中身も知らずに嫌がっている、という可笑しさ。B は叔父側の spiritual importance、D は冒頭の soft snap を使った引っかけ（冒頭は世間の見方で、コーキーの考えではない）。"
+        "explanation": "何をするのか知らないのに「本能的にひどいものだと分かる」と言っている＝中身も知らずに嫌がっている、という可笑しさ。B と D は叔父側の spiritual importance を使った引っかけ（ジュートを神聖視しているのは叔父）。C の小遣いの話は本文にない。"
       }
     },
     {
@@ -748,8 +733,8 @@
         "source": {
           "kind": "audio",
           "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
-          "start": 79.1,
-          "end": 141.5,
+          "start": 81.0,
+          "end": 121.4,
           "credit": "LibriVox (read by Mark Nelson)"
         },
         "work": {
@@ -760,8 +745,8 @@
         },
         "lines": [
           {
-            "text": "As an instance of what I mean, I remember meeting Monty Byng in Bond Street one morning, looking the last word in a grey check suit, and I felt I should never be happy till I had one like it. I dug the address of the tailors out of him, and had them working on the thing inside the hour.",
-            "t": 79.1
+            "text": "I remember meeting Monty Byng in Bond Street one morning, looking the last word in a grey check suit, and I felt I should never be happy till I had one like it. I dug the address of the tailors out of him, and had them working on the thing inside the hour.",
+            "t": 81.0
           },
           {
             "text": "\"Jeeves,\" I said that evening. \"I'm getting a check suit like that one of Mr. Byng's.\"",
@@ -778,17 +763,12 @@
           {
             "text": "\"Unsuitable for you, sir.\"",
             "t": 118.3
-          },
-          {
-            "text": "Well, the long and the short of it was that the confounded thing came home, and I put it on, and when I caught sight of myself in the glass I nearly swooned. Jeeves was perfectly right. I looked a cross between a music-hall comedian and a cheap bookie. Yet Monty had looked fine in absolutely the same stuff.",
-            "t": 121.2
           }
         ],
         "keyPoints": [
           "The narrator saw a friend's stylish check suit and ordered one just like it",
           "Jeeves firmly said it would not suit him",
-          "The narrator ignored the advice",
-          "When the suit arrived it looked terrible on him, so Jeeves had been right"
+          "The narrator ignored the advice"
         ]
       },
       "task": {
@@ -914,7 +894,7 @@
           "kind": "audio",
           "url": "https://archive.org/download/my_man_jeeves_librivox/my_man_jeeves_01_wodehouse_64kb.mp3",
           "start": 391.6,
-          "end": 453.4,
+          "end": 423.7,
           "credit": "LibriVox (read by Mark Nelson)"
         },
         "work": {
@@ -927,26 +907,12 @@
           {
             "text": "Now, a great many fellows think that having a rich uncle is a pretty soft snap: but, according to Corky, such is not the case. Corky's uncle was a robust sort of cove, who looked like living for ever. He was fifty-one, and it seemed as if he might go to par. It was not this, however, that distressed poor old Corky, for he was not bigoted and had no objection to the man going on living. What Corky kicked at was the way the above Worple used to harry him.",
             "t": 391.6
-          },
-          {
-            "text": "Corky's uncle, you see, didn't want him to be an artist. He didn't think he had any talent in that direction. He was always urging him to chuck Art and go into the jute business and start at the bottom and work his way up.",
-            "t": 423.5
-          },
-          {
-            "text": "Jute had apparently become a sort of obsession with him. He seemed to attach almost a spiritual importance to it.",
-            "t": 437.9
-          },
-          {
-            "text": "And what Corky said was that, while he didn't know what they did at the bottom of the jute business, instinct told him that it was something too beastly for words.",
-            "t": 444.4
           }
         ],
         "keyPoints": [
           "People think a rich uncle makes life easy, but Corky disagrees",
-          "His problem is not that his uncle is healthy but that the uncle keeps pressuring him",
-          "His uncle doesn't think he has talent and wants him to quit art",
-          "The uncle wants him to join the jute business and start at the bottom",
-          "Corky dreads the idea without even knowing what the work is"
+          "His uncle is healthy, but that is not the problem",
+          "What bothers Corky is how his uncle pressures him"
         ]
       },
       "task": {
@@ -1015,12 +981,12 @@
       "passage": {
         "level": "C2",
         "genre": "narration",
-        "title": "The limit of tolerance",
+        "title": "Gatsby, the exception",
         "situation": "長編小説の書き出し。語り手ニックがギャツビーについて語る",
         "source": {
           "kind": "audio",
           "url": "https://archive.org/download/greatgatsby_2101_librivox/greatgatsby_01_fitzgerald_64kb.mp3",
-          "start": 128.9,
+          "start": 143.4,
           "end": 194.1,
           "credit": "LibriVox (read by Kara Shallenberg)"
         },
@@ -1031,10 +997,6 @@
           "textUrl": "https://www.gutenberg.org/ebooks/64317"
         },
         "lines": [
-          {
-            "text": "And, after boasting this way of my tolerance, I come to the admission that it has a limit. Conduct may be founded on the hard rock or the wet marshes, but after a certain point I don't care what it's founded on.",
-            "t": 128.9
-          },
           {
             "text": "When I came back from the East last autumn I felt that I wanted the world to be in uniform and at a sort of moral attention forever; I wanted no more riotous excursions with privileged glimpses into the human heart.",
             "t": 143.4
@@ -1049,9 +1011,8 @@
           }
         ],
         "keyPoints": [
-          "The narrator admits his tolerance has a limit",
-          "After returning from the East he wanted people to behave properly",
-          "Gatsby was the only exception",
+          "After returning from the East, the narrator wanted people to behave properly",
+          "Gatsby was the only exception to this reaction",
           "He scorns what Gatsby stood for, yet sees something gorgeous in him"
         ]
       },
