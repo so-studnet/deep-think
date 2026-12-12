@@ -49,7 +49,7 @@ export function Practice() {
   const media = useRef<MediaHandle>(null);
   const [currentId, setCurrentId] = useState<string | null>(null);
   const [answered, setAnswered] = useState<Attempt | null>(null);
-  const [transcriptShown, setTranscriptShown] = useState(false);
+  const [audioOpen, setAudioOpen] = useState(false);
 
   const level = resolveLevel(settings.level, QUESTIONS, attempts);
   const pool = level ? poolFor(QUESTIONS, attempts, level) : QUESTIONS;
@@ -84,19 +84,18 @@ export function Practice() {
     id: newId(),
     questionId: current.id,
     answeredAt: new Date().toISOString(),
-    transcriptShown,
+    transcriptShown: true, // 本文はいつも見える（読んで解くのが基本）
   });
 
   const next = () => {
     const q = pickNext(pool, attempts, current.id);
     setCurrentId(q?.id ?? null);
     setAnswered(null);
-    setTranscriptShown(false);
+    setAudioOpen(false);
     window.scrollTo({ top: 0 });
   };
 
   const { passage, task } = current;
-  const showTranscript = transcriptShown || answered !== null;
   const canGoNext =
     answered !== null &&
     (answered.kind === "choice" ||
@@ -125,33 +124,38 @@ export function Practice() {
           <span className="truncate">{passage.situation}</span>
         </div>
 
-        <MediaPlayer
-          key={current.id}
-          ref={media}
-          passage={passage}
-          rate={settings.rate}
-          onRate={(rate) => updateSettings((s) => ({ ...s, rate }))}
-          shift={adjust[current.id]}
-          onNudge={(edge, delta) => updateAdjust((a) => nudge(a, current.id, edge, delta))}
-          onReset={() =>
-            updateAdjust((a) => {
-              const rest = { ...a };
-              delete rest[current.id];
-              return rest;
-            })
-          }
+        <Transcript
+          question={current}
+          large
+          onPlayLine={audioOpen ? (start, end) => media.current?.playRange(start, end) : undefined}
         />
         <Credit passage={passage} />
 
-        {showTranscript ? (
-          <Transcript question={current} onPlayLine={(start, end) => media.current?.playRange(start, end)} />
+        {audioOpen ? (
+          <MediaPlayer
+            key={current.id}
+            ref={media}
+            passage={passage}
+            rate={settings.rate}
+            onRate={(rate) => updateSettings((s) => ({ ...s, rate }))}
+            shift={adjust[current.id]}
+            onNudge={(edge, delta) => updateAdjust((a) => nudge(a, current.id, edge, delta))}
+            onReset={() =>
+              updateAdjust((a) => {
+                const rest = { ...a };
+                delete rest[current.id];
+                return rest;
+              })
+            }
+          />
         ) : (
           <button
             type="button"
-            onClick={() => setTranscriptShown(true)}
-            className="self-start text-sm underline underline-offset-4"
+            onClick={() => setAudioOpen(true)}
+            className="flex h-12 items-center justify-center gap-2 rounded-2xl border-2 border-zinc-200 text-base dark:border-zinc-800"
           >
-            {passage.work ? "本文を見る（読んで解く）" : "本文を見る"}
+            <span aria-hidden>🔊</span>
+            {passage.source.kind === "text" ? "読み上げで聞く" : "音声で聞く"}
           </button>
         )}
       </section>
@@ -236,13 +240,19 @@ function lineEnd(passage: Passage, i: number): number | null {
 export function Transcript({
   question,
   onPlayLine,
+  large = false,
 }: {
   question: Question;
   onPlayLine?: (start: number, end: number) => void;
+  /** 練習画面では本文が主役なので大きめの字にする */
+  large?: boolean;
 }) {
   const { passage, task } = question;
   return (
-    <div className="flex flex-col gap-1.5 rounded-2xl bg-zinc-50 p-3 leading-relaxed dark:bg-zinc-900" lang="en">
+    <div
+      className={`flex flex-col rounded-2xl bg-zinc-50 p-3 dark:bg-zinc-900 ${large ? "gap-3 text-[17px] leading-7" : "gap-1.5 leading-relaxed"}`}
+      lang="en"
+    >
       {passage.lines.map((l, i) => (
         <p key={i}>
           {onPlayLine && l.t !== undefined && lineEnd(passage, i) !== null && (

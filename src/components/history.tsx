@@ -1,6 +1,6 @@
 "use client";
 
-import { listeningOnlyRate, statsByKind } from "@/lib/domain/history";
+import { statsByKind } from "@/lib/domain/history";
 import { attemptScore } from "@/lib/domain/queue";
 import { useQuestions, useSaved } from "@/lib/store";
 import { GradingView } from "./grading-view";
@@ -14,7 +14,6 @@ export function History() {
   const byId = new Map(QUESTIONS.map((q) => [q.id, q]));
   const recent = [...attempts].sort((a, b) => b.answeredAt.localeCompare(a.answeredAt)).slice(0, 50);
   const kinds = statsByKind(QUESTIONS, attempts);
-  const listening = listeningOnlyRate(attempts);
 
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-5 px-4 pt-4 pb-6">
@@ -37,9 +36,6 @@ export function History() {
                 </li>
               ))}
             </ul>
-            {listening !== null && (
-              <p className="mt-3 text-sm">本文を見ずに解いた割合：{pct(listening)}</p>
-            )}
           </section>
 
           <section className="flex flex-col gap-2">

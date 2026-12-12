@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { listeningOnlyRate, statsByKind } from "./history";
+import { statsByKind } from "./history";
 import type { Attempt, Question } from "./types";
 
 const choice = (id: string, type: "gist" | "next"): Question => ({
@@ -25,12 +25,5 @@ describe("statsByKind", () => {
     const qs = [choice("a", "gist")];
     const s = statsByKind(qs, [at("a", 1, false), at("a", 2, true)], 1);
     expect(s[0]).toEqual({ kind: "gist", count: 1, average: 1 });
-  });
-});
-
-describe("listeningOnlyRate", () => {
-  it("本文を見なかった割合", () => {
-    expect(listeningOnlyRate([])).toBeNull();
-    expect(listeningOnlyRate([at("a", 1, true, true), at("a", 2, true)])).toBe(0.5);
   });
 });

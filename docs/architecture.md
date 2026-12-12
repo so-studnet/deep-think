@@ -6,7 +6,7 @@
 |---|---|---|
 | 画面・サーバー処理 | Next.js 16（App Router）+ TypeScript + Tailwind CSS 4 | 画面と API（採点）を 1 つのプロジェクトで書ける |
 | 保存 | localStorage（M1〜）→ Supabase（必要になったら） | まずは無料・設定なしで触れる形に |
-| 再生 | YouTube の埋め込みプレーヤー（IFrame Player API）、`<audio>`（LibriVox など）、本文だけならブラウザの Web Speech API | 区間だけ再生し、終わりで止める |
+| 再生（任意） | YouTube の埋め込みプレーヤー（IFrame Player API）、`<audio>`（LibriVox など）、本文だけならブラウザの Web Speech API | 本文が主役。「音声で聞く」を押したときだけ読み込み、区間だけ再生して終わりで止める |
 | 採点 AI | Groq API（OpenAI 互換、既定モデル `llama-3.3-70b-versatile`、`GROQ_MODEL` で変更可） | 無料枠。キーはサーバー側だけで使う |
 | 問題の生成 | Claude Code のセッションで YouTube・本から JSON パックを作る（`.claude/skills/deep-think-pack/`） | 追加費用なし |
 | テスト | Vitest（純粋関数）、Playwright（画面の確認） | |
@@ -68,5 +68,6 @@ src/
 
 - YouTube：埋め込みプレーヤーを表示したまま使う（規約で隠せない）。字幕モジュールは外す（答えが見えるため）。`seekTo(start)` → 再生 → 0.1 秒ごとに現在位置を見て `end` で止める
 - 音声：`<audio>` の `currentTime` を start にして再生し、同じく end で止める。シークにはサーバーの Range 対応が要る
-- 本文の各行に `t` があれば、行の ▶ でその文から次の文の頭までを聞き直せる
+- 本文の各行に `t` があれば、音声を開いたあと行の ▶ でその文から次の文の頭までを聞き直せる
+- 解答の `transcriptShown` は、本文をいつも表示するようになったため常に true（古い記録との互換のため残す）
 - 速度は 0.75 / 1 / 1.25（YouTube が 0.25 刻みのため）
