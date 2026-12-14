@@ -5,7 +5,7 @@
 | 用途 | 使うもの | 理由 |
 |---|---|---|
 | 画面・サーバー処理 | Next.js 16（App Router）+ TypeScript + Tailwind CSS 4 | 画面と API（採点）を 1 つのプロジェクトで書ける |
-| 保存 | localStorage（M1〜）→ Supabase（必要になったら） | まずは無料・設定なしで触れる形に |
+| 保存 | localStorage が正本。ログイン中は Supabase と同期（M10〜） | 設定なし・オフラインでも使え、ログインすれば端末間で同じ記録になる |
 | 再生（任意） | YouTube の埋め込みプレーヤー（IFrame Player API）、`<audio>`（LibriVox など）、本文だけならブラウザの Web Speech API | 本文が主役。「音声で聞く」を押したときだけ読み込み、区間だけ再生して終わりで止める |
 | 採点 AI | Groq API（OpenAI 互換、既定モデル `llama-3.3-70b-versatile`、`GROQ_MODEL` で変更可） | 無料枠。キーはサーバー側だけで使う |
 | 問題の生成 | Claude Code のセッションで YouTube・本から JSON パックを作る（`.claude/skills/deep-think-pack/`） | 追加費用なし |
@@ -44,6 +44,19 @@
 
 - 間違えやすいロジックは `src/lib/domain/` の純粋関数にしてテストする（パックの検証、出題順、今日の集計、保存データの読み込み、声の割り当て）
 - 保存は `src/lib/store.ts` の `useSaved` / `update` の裏に隠す。保存先を変えても画面は変えない
+
+## 端末間の同期（M10）
+
+- Supabase は他のアプリと共有のプロジェクト。テーブルは接頭辞 `dt_` 付き（ListenShorts の `ls_` と同じやり方）。ログインも他のアプリと同じアカウント
+  - `dt_attempts`：解答の記録 1 件 1 行（`data` に Attempt の JSON）
+  - `dt_kv`：`settings` / `packs` / `clip-adjust` の 3 行（`changed_at` は端末で値を変えた時刻）
+  - RLS は「自分の行だけ」。マイグレーションは `supabase/migrations/`、RLS のテストは `supabase/tests/`（`scripts/test-db.sh` で一時的な PostgreSQL に流す。`npm run check` に入っている）
+- この端末の localStorage が正本。`src/lib/sync.ts` が、ログイン時・この端末での変更の 1.5 秒後・画面に戻ったとき・通信が戻ったときに同期する
+- 何を送り・受け取るかは `src/lib/domain/sync.ts` の純粋関数が決める。前回一致していた状態のハッシュ（基準、localStorage の `deep-think:sync:v1`）と、この端末・サーバーの 3 つを比べる
+  - 解答の記録：両方の端末で増えたものは合わせる。片方で消したもの（記録のリセット）は他方からも消す。同じ記録が両方で変わったらこの端末を優先
+  - 設定など：片方だけ変わっていればそちら、両方なら新しく変えたほう
+- 送信に失敗しても、この端末の記録はそのまま。次の同期で送り直す（計画は何度やり直しても同じ結果になる）
+- 環境変数 `NEXT_PUBLIC_SUPABASE_URL` / `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` がなければ同期せず、この端末だけで動く
 - 出題順（`pickNext`）：未回答 → 直近の点数が 80% 未満の問題（古い順）→ 最後に解いたのが古い順。直前の問題は避ける
 - 現在時刻は `useNowMinute` から読む（Next.js の事前描画で `new Date()` を使えないため）
 
@@ -60,6 +73,8 @@ src/
     grade-client.ts  /api/grade の呼び出し
     youtube.ts    IFrame Player API の読み込み
     store.ts      ブラウザ内保存
+    sync.ts       端末間の同期（Supabase）
+    supabase.ts   Supabase クライアント
     speech.ts     読み上げ
     use-now.ts    現在時刻
 ```

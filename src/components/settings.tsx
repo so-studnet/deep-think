@@ -4,6 +4,7 @@ import { useState } from "react";
 import { BUNDLED_PACKS } from "@/content";
 import { autoLevel, levelsIn, type LevelSetting } from "@/lib/domain/level";
 import { importPack, removePack } from "@/lib/domain/packs";
+import { SyncPanel } from "./sync-panel";
 import { update, updatePacks, updateSettings, usePacks, useQuestions, useSaved, useSettings } from "@/lib/store";
 
 export function SettingsView() {
@@ -17,6 +18,8 @@ export function SettingsView() {
   return (
     <div className="mx-auto flex w-full max-w-xl flex-1 flex-col gap-6 px-4 pt-4 pb-6">
       <h1 className="text-lg font-semibold">設定</h1>
+
+      <SyncPanel />
 
       <PackManager />
 
@@ -45,7 +48,7 @@ export function SettingsView() {
 
       <section className="flex flex-col gap-2">
         <h2 className="font-semibold">記録</h2>
-        <p className="text-sm">解答 {attempts.length} 件（この端末のブラウザに保存）</p>
+        <p className="text-sm">解答 {attempts.length} 件</p>
         <button
           type="button"
           onClick={() => {
@@ -55,7 +58,7 @@ export function SettingsView() {
           }}
           className="h-11 self-start rounded-xl border-2 border-rose-400 px-4 text-sm"
         >
-          {confirmReset ? "もう一度押すと全部消えます" : "記録をすべて消す"}
+          {confirmReset ? "もう一度押すと全部消えます（同期中の端末からも消えます）" : "記録をすべて消す"}
         </button>
       </section>
     </div>
@@ -95,7 +98,7 @@ function PackManager() {
     <section className="flex flex-col gap-3">
       <h2 className="font-semibold">パック</h2>
       <p className="text-sm">
-        問題のパック（JSON ファイル）を読み込みます。同じ id のパックは新しいものに置き換わります。この端末のブラウザに保存されます。
+        問題のパック（JSON ファイル）を読み込みます。同じ id のパックは新しいものに置き換わります。この端末に保存され、ログイン中は他の端末にも同期されます。
       </p>
 
       <label className="flex h-12 cursor-pointer items-center justify-center rounded-xl bg-indigo-600 font-semibold text-white">

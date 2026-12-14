@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import { SyncBoot } from "@/components/sync-boot";
 import { TabBar } from "@/components/tab-bar";
 import "./globals.css";
 
@@ -24,6 +25,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="flex min-h-full flex-col">
         <main className="flex flex-1 flex-col pt-[env(safe-area-inset-top)]">{children}</main>
         <TabBar />
+        <SyncBoot />
       </body>
     </html>
   );
